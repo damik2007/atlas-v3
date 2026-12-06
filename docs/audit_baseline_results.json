@@ -1,0 +1,23 @@
+{
+  "url": "http://localhost:4173",
+  "timestamp": "2026-11-14T17:24:28.244Z",
+  "routesAudited": 16,
+  "viewports": [
+    "desktop",
+    "mobile"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "summary": {
+    "p0": 0,
+    "p1": 0,
+    "p2": 0
+  },
+  "issues": [],
+  "axeViolations": [],
+  "overflows": [],
+  "consoleErrors": [],
+  "failedRequests": []
+}

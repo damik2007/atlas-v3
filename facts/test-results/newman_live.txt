@@ -1,0 +1,155 @@
+Running newman test suite against live Azure API...
+newman
+
+ATLAS Tenders API Test Suite
+
+❏ 01 Auth
+↳ Register User
+  POST https://atlas-tenders-api-k79b.azurewebsites.net/api/auth/register [201 Created, 1.12kB, 401ms]
+  ✓  Status code is 201
+  ✓  Token returned and stored
+
+↳ Login User A
+  POST https://atlas-tenders-api-k79b.azurewebsites.net/api/auth/login [200 OK, 1.14kB, 210ms]
+  ✓  Status code is 200
+  ✓  Valid token received
+
+↳ Get Current Profile (Me)
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/auth/me [200 OK, 822B, 39ms]
+  ✓  Status code is 200
+  ✓  Profile matches User A
+
+↳ Reject Wrong Password
+  POST https://atlas-tenders-api-k79b.azurewebsites.net/api/auth/login [401 Unauthorized, 765B, 259ms]
+  ✓  Status code is 401
+
+❏ 02 Bootstrap
+↳ Fast Bootstrap
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/bootstrap [200 OK, 2.33kB, 52ms]
+  ✓  Status code is 200
+  ✓  Bootstrap returns user and active company
+
+❏ 03 Companies CRUD
+↳ List Companies
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/companies [200 OK, 2.12kB, 38ms]
+  ✓  Status code is 200
+
+↳ Create Company
+  POST https://atlas-tenders-api-k79b.azurewebsites.net/api/companies [201 Created, 1.11kB, 47ms]
+  ✓  Status code is 201
+
+↳ Get Company Details
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/companies/6af9bea7f6a508d38b31f2a4 [200 OK, 1.1kB, 35ms]
+  ✓  Status code is 200
+  ✓  Matches created company
+
+↳ Update Company (PATCH)
+  PATCH https://atlas-tenders-api-k79b.azurewebsites.net/api/companies/6af9bea7f6a508d38b31f2a4 [200 OK, 1.06kB, 48ms]
+  ✓  Status code is 200
+
+↳ Delete Company
+  DELETE https://atlas-tenders-api-k79b.azurewebsites.net/api/companies/6af9bea7f6a508d38b31f2a4 [204 No Content, 504B, 42ms]
+  ✓  Status code is 204
+
+❏ 04 Notes CRUD
+↳ Create Private Note
+  POST https://atlas-tenders-api-k79b.azurewebsites.net/api/notes [201 Created, 924B, 49ms]
+  ✓  Status code is 201
+
+↳ List Notes for Tender
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/notes?tenderId=TND-IN-0001 [200 OK, 921B, 48ms]
+  ✓  Status code is 200
+
+↳ Delete Note
+  DELETE https://atlas-tenders-api-k79b.azurewebsites.net/api/notes/6af9bea7f6a508d38b31f2a5 [204 No Content, 504B, 39ms]
+  ✓  Status code is 204
+
+❏ 05 Saved Tenders
+↳ Save Tender
+  POST https://atlas-tenders-api-k79b.azurewebsites.net/api/saved [201 Created, 3.15kB, 39ms]
+  ✓  Status code is 201
+
+↳ List Saved Tenders
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/saved [200 OK, 3.15kB, 48ms]
+  ✓  Status code is 200
+
+↳ Unsave Tender
+  DELETE https://atlas-tenders-api-k79b.azurewebsites.net/api/saved/TND-IN-0001 [204 No Content, 504B, 38ms]
+  ✓  Status code is 204
+
+❏ 06 Catalog & XML
+↳ Get Countries
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/countries [200 OK, 13.19kB, 42ms]
+  ✓  Status code is 200
+
+↳ Get Tenders Filtered
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/tenders?country=IN [200 OK, 149.15kB, 46ms]
+  ✓  Status code is 200
+
+↳ Get Tender Detail
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/tenders/TND-IN-0001 [200 OK, 3kB, 152ms]
+  ✓  Status code is 200
+
+↳ Get Tender XML View
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/tenders/TND-IN-0001.xml [200 OK, 1.35kB, 52ms]
+  ✓  Status code is 200
+  ✓  Content-Type is XML
+
+❏ 07 Engines Parity
+↳ Match Tenders Engine
+  POST https://atlas-tenders-api-k79b.azurewebsites.net/api/engines/match [200 OK, 244.84kB, 1016ms]
+  ✓  Status code is 200
+
+↳ Check Eligibility Engine
+  POST https://atlas-tenders-api-k79b.azurewebsites.net/api/engines/eligibility [200 OK, 2.73kB, 82ms]
+  ✓  Status code is 200
+
+❏ 08 Feedback Survey
+↳ Submit Feedback
+  POST https://atlas-tenders-api-k79b.azurewebsites.net/api/feedback [201 Created, 827B, 62ms]
+  ✓  Status code is 201
+
+↳ Honeypot Spam Defense Check
+  POST https://atlas-tenders-api-k79b.azurewebsites.net/api/feedback [400 Bad Request, 751B, 55ms]
+  ✓  Status code is 400 for spam
+
+↳ Feedback Summary Aggregates
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/feedback/summary [200 OK, 831B, 87ms]
+  ✓  Status code is 200
+
+↳ Feedback Export Auth Check
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/feedback/export [401 Unauthorized, 696B, 46ms]
+  ✓  Status code is 401 without export key
+
+↳ Feedback Export With Key
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/feedback/export [200 OK, 622B, 40ms]
+  ✓  Status code is 200 with valid export key
+
+❏ 09 Health & Metadata
+↳ Health Check
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/health [200 OK, 707B, 31ms]
+  ✓  Status code is 200
+
+↳ API Version
+  GET https://atlas-tenders-api-k79b.azurewebsites.net/api/version [200 OK, 780B, 33ms]
+  ✓  Status code is 200
+
+┌─────────────────────────┬─────────────────────┬────────────────────┐
+│                         │            executed │             failed │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│              iterations │                   1 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│                requests │                  29 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│            test-scripts │                  29 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│      prerequest-scripts │                   0 │                  0 │
+├─────────────────────────┼─────────────────────┼────────────────────┤
+│              assertions │                  35 │                  0 │
+├─────────────────────────┴─────────────────────┴────────────────────┤
+│ total run duration: 3.5s                                           │
+├────────────────────────────────────────────────────────────────────┤
+│ total data received: 422.03kB (approx)                             │
+├────────────────────────────────────────────────────────────────────┤
+│ average response time: 109ms [min: 31ms, max: 1016ms, s.d.: 189ms] │
+└────────────────────────────────────────────────────────────────────┘

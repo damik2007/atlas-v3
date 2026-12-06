@@ -1,0 +1,34 @@
+/* Reset, typography, focus ring, selection, scrollbar, reduced motion. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; color-scheme: light; scroll-padding-top: calc(var(--header-h) + 16px); }
+html[data-theme="dark"] { color-scheme: dark; }
+body {
+  margin: 0; min-height: 100vh; background-color: var(--bg); background-image: var(--paper-noise);
+  color: var(--ink); font-family: var(--font-body); font-size: var(--fs-2); line-height: 1.6;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+h1, h2, h3, h4 { font-family: var(--font-head); font-optical-sizing: auto; font-weight: 600; line-height: 1.15; margin: 0 0 var(--s-3); letter-spacing: -0.01em; text-wrap: balance; }
+h1 { font-size: var(--fs-5); } h2 { font-size: var(--fs-4); } h3 { font-size: var(--fs-3); } h4 { font-size: var(--fs-2); }
+@media (min-width: 900px) { h1 { font-size: var(--fs-6); } }
+p { margin: 0 0 var(--s-4); max-width: 68ch; }
+a { color: var(--ink); text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--ink); }
+small, .at-small { font-size: var(--fs-1); }
+ul, ol { padding-left: 1.25em; margin: 0 0 var(--s-4); }
+hr { border: 0; border-top: 1px solid var(--line); margin: var(--s-5) 0; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 600; }
+th, td { padding: var(--s-2) var(--s-3); border-bottom: 1px solid var(--line); vertical-align: top; }
+.at-mono { font-family: var(--font-mono); font-size: 0.9em; font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+* { scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.at-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.at-skip { position: absolute; left: var(--s-3); top: -80px; background: var(--accent); color: var(--accent-ink); padding: var(--s-2) var(--s-4); border-radius: var(--r-1); z-index: 100; font-weight: 600; }
+.at-skip:focus { top: var(--s-3); }
+html.at-theme-fade, html.at-theme-fade *, html.at-theme-fade *::before, html.at-theme-fade *::after {
+  transition: background-color var(--t-med) var(--ease), color var(--t-med) var(--ease), border-color var(--t-med) var(--ease) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

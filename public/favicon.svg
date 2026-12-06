@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <circle cx="16" cy="16" r="14" fill="#10263B" stroke="#D9CFBA" stroke-width="2"/>
+  <circle cx="16" cy="16" r="11" stroke="#3C5266" stroke-width="1" stroke-dasharray="2 2"/>
+  <!-- Compass star -->
+  <polygon points="16,5 19,13 27,16 19,19 16,27 13,19 5,16 13,13" fill="#E8871E"/>
+  <polygon points="16,5 19,13 16,16 13,13" fill="#F0B45F"/>
+  <polygon points="16,27 19,19 16,16 13,19" fill="#B4540B"/>
+  <circle cx="16" cy="16" r="2.5" fill="#FFFDF8"/>
+</svg>

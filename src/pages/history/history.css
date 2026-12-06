@@ -1,0 +1,16 @@
+/* Past Results page. Colour only through variables. */
+.hi-page { width:100%; max-width:1000px; margin:0 auto; padding:var(--s-5) var(--s-4) var(--s-7); display:grid; grid-template-columns:minmax(0, 1fr); gap:var(--s-5); min-width:0; box-sizing:border-box; overflow-x:hidden; }
+.hi-h { font-family:var(--font-head); font-size:var(--fs-3); margin:0 0 var(--s-2); }
+.hi-block { width:100%; max-width:100%; min-width:0; padding:var(--s-4) 0; border-top:2px solid var(--ink); overflow-x:hidden; }
+.hi-block > div { width:100%; max-width:100%; min-width:0; }
+.hi-take { font-size:var(--fs-2); max-width:62ch; margin:var(--s-2) 0 var(--s-3); } .hi-small { font-size:var(--fs-1); color:var(--ink-3); }
+.hi-filters { display:flex; flex-wrap:wrap; gap:var(--s-3); align-items:end; padding:var(--s-4); background:var(--surface); border:1px solid var(--line); border-radius:var(--r-2); min-width:0; max-width:100%; box-sizing:border-box; }
+.hi-f { display:grid; gap:var(--s-1); font-size:var(--fs-1); min-width:0; } .hi-f select { min-height:44px; padding:0 var(--s-3); border:1px solid var(--line); border-radius:var(--r-1); background:var(--surface); color:var(--ink); font:inherit; max-width:100%; }
+.hi-count { margin:0; } .hi-svg { width:100%; max-width:100%; height:auto; display:block; min-width:0; }
+.hi-legend { display:flex; flex-wrap:wrap; gap:var(--s-4); list-style:none; padding:0; margin:var(--s-2) 0; font-size:var(--fs-1); } .hi-sw { display:inline-block; width:14px; height:14px; margin-right:var(--s-2); vertical-align:-2px; border-radius:3px; }
+.hi-range { display:grid; gap:var(--s-2); margin-top:var(--s-3); min-width:0; width:100%; max-width:100%; } .hi-range input { width:100%; max-width:100%; min-height:44px; accent-color:var(--accent); box-sizing:border-box; }
+.hi-scroll { overflow-x:auto; } .hi-table { width:100%; border-collapse:collapse; font-size:var(--fs-1); } .hi-table th, .hi-table td { padding:var(--s-2) var(--s-3); text-align:left; border-bottom:1px solid var(--line); }
+.hi-link { background:none; border:0; color:var(--info); text-decoration:underline; cursor:pointer; min-height:44px; font:inherit; padding:0; }
+.hi-sim { list-style:none; padding:0; display:grid; gap:var(--s-2); } .hi-sim li { padding:var(--s-2) 0; border-bottom:1px dotted var(--line); }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+@media print { .hi-filters, .hi-link { display:none; } .hi-block { break-inside:avoid; } }

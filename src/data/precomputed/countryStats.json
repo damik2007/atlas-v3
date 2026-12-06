@@ -1,0 +1,634 @@
+{
+  "IN": {
+    "code": "IN",
+    "name": "India",
+    "tendersCount": 66,
+    "openCount": 64,
+    "closingSoonCount": 6,
+    "totalValueUSD": 379170000,
+    "avgValueUSD": 5745000,
+    "sectorsDistribution": {
+      "it_software": 16,
+      "urban_smart_city": 6,
+      "healthcare": 2,
+      "water_sanitation": 8,
+      "education": 6,
+      "civil_works": 7,
+      "energy_power": 7,
+      "consulting_services": 2,
+      "telecom": 5,
+      "agriculture": 2,
+      "manufacturing_supplies": 2,
+      "transport_logistics": 3
+    }
+  },
+  "US": {
+    "code": "US",
+    "name": "United States",
+    "tendersCount": 30,
+    "openCount": 29,
+    "closingSoonCount": 3,
+    "totalValueUSD": 133330000,
+    "avgValueUSD": 4444333,
+    "sectorsDistribution": {
+      "it_software": 3,
+      "energy_power": 5,
+      "healthcare": 3,
+      "water_sanitation": 6,
+      "civil_works": 2,
+      "education": 3,
+      "transport_logistics": 1,
+      "defence_security": 2,
+      "consulting_services": 3,
+      "telecom": 1,
+      "agriculture": 1
+    }
+  },
+  "GB": {
+    "code": "GB",
+    "name": "United Kingdom",
+    "tendersCount": 11,
+    "openCount": 9,
+    "closingSoonCount": 1,
+    "totalValueUSD": 73310000,
+    "avgValueUSD": 6664545,
+    "sectorsDistribution": {
+      "urban_smart_city": 2,
+      "defence_security": 1,
+      "it_software": 1,
+      "transport_logistics": 2,
+      "civil_works": 1,
+      "consulting_services": 1,
+      "water_sanitation": 1,
+      "healthcare": 2
+    }
+  },
+  "DE": {
+    "code": "DE",
+    "name": "Germany",
+    "tendersCount": 12,
+    "openCount": 11,
+    "closingSoonCount": 2,
+    "totalValueUSD": 111070000,
+    "avgValueUSD": 9255833,
+    "sectorsDistribution": {
+      "it_software": 1,
+      "manufacturing_supplies": 1,
+      "energy_power": 1,
+      "healthcare": 2,
+      "defence_security": 1,
+      "water_sanitation": 1,
+      "civil_works": 1,
+      "education": 2,
+      "transport_logistics": 1,
+      "urban_smart_city": 1
+    }
+  },
+  "FR": {
+    "code": "FR",
+    "name": "France",
+    "tendersCount": 12,
+    "openCount": 10,
+    "closingSoonCount": 0,
+    "totalValueUSD": 70130000,
+    "avgValueUSD": 5844167,
+    "sectorsDistribution": {
+      "transport_logistics": 2,
+      "water_sanitation": 4,
+      "defence_security": 2,
+      "urban_smart_city": 1,
+      "civil_works": 2,
+      "it_software": 1
+    }
+  },
+  "IT": {
+    "code": "IT",
+    "name": "Italy",
+    "tendersCount": 9,
+    "openCount": 9,
+    "closingSoonCount": 1,
+    "totalValueUSD": 90810000,
+    "avgValueUSD": 10090000,
+    "sectorsDistribution": {
+      "civil_works": 3,
+      "it_software": 2,
+      "energy_power": 2,
+      "education": 1,
+      "urban_smart_city": 1
+    }
+  },
+  "ES": {
+    "code": "ES",
+    "name": "Spain",
+    "tendersCount": 8,
+    "openCount": 6,
+    "closingSoonCount": 0,
+    "totalValueUSD": 11170000,
+    "avgValueUSD": 1396250,
+    "sectorsDistribution": {
+      "healthcare": 1,
+      "energy_power": 2,
+      "transport_logistics": 1,
+      "it_software": 1,
+      "consulting_services": 2,
+      "water_sanitation": 1
+    }
+  },
+  "NL": {
+    "code": "NL",
+    "name": "Netherlands",
+    "tendersCount": 7,
+    "openCount": 6,
+    "closingSoonCount": 0,
+    "totalValueUSD": 15430000,
+    "avgValueUSD": 2204286,
+    "sectorsDistribution": {
+      "transport_logistics": 1,
+      "it_software": 2,
+      "education": 1,
+      "water_sanitation": 1,
+      "healthcare": 1,
+      "energy_power": 1
+    }
+  },
+  "SE": {
+    "code": "SE",
+    "name": "Sweden",
+    "tendersCount": 5,
+    "openCount": 5,
+    "closingSoonCount": 1,
+    "totalValueUSD": 27500000,
+    "avgValueUSD": 5500000,
+    "sectorsDistribution": {
+      "energy_power": 2,
+      "transport_logistics": 1,
+      "healthcare": 2
+    }
+  },
+  "PL": {
+    "code": "PL",
+    "name": "Poland",
+    "tendersCount": 5,
+    "openCount": 5,
+    "closingSoonCount": 0,
+    "totalValueUSD": 17000000,
+    "avgValueUSD": 3400000,
+    "sectorsDistribution": {
+      "transport_logistics": 2,
+      "urban_smart_city": 2,
+      "it_software": 1
+    }
+  },
+  "IE": {
+    "code": "IE",
+    "name": "Ireland",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 1,
+    "totalValueUSD": 2600000,
+    "avgValueUSD": 866667,
+    "sectorsDistribution": {
+      "telecom": 1,
+      "consulting_services": 2
+    }
+  },
+  "AE": {
+    "code": "AE",
+    "name": "United Arab Emirates",
+    "tendersCount": 14,
+    "openCount": 10,
+    "closingSoonCount": 1,
+    "totalValueUSD": 96370000,
+    "avgValueUSD": 6883571,
+    "sectorsDistribution": {
+      "it_software": 2,
+      "telecom": 2,
+      "healthcare": 1,
+      "urban_smart_city": 2,
+      "defence_security": 1,
+      "civil_works": 5,
+      "water_sanitation": 1
+    }
+  },
+  "SA": {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "tendersCount": 10,
+    "openCount": 10,
+    "closingSoonCount": 2,
+    "totalValueUSD": 31050000,
+    "avgValueUSD": 3105000,
+    "sectorsDistribution": {
+      "healthcare": 1,
+      "it_software": 2,
+      "consulting_services": 4,
+      "civil_works": 1,
+      "manufacturing_supplies": 2
+    }
+  },
+  "QA": {
+    "code": "QA",
+    "name": "Qatar",
+    "tendersCount": 6,
+    "openCount": 4,
+    "closingSoonCount": 0,
+    "totalValueUSD": 69150000,
+    "avgValueUSD": 11525000,
+    "sectorsDistribution": {
+      "urban_smart_city": 2,
+      "civil_works": 2,
+      "healthcare": 1,
+      "consulting_services": 1
+    }
+  },
+  "SG": {
+    "code": "SG",
+    "name": "Singapore",
+    "tendersCount": 4,
+    "openCount": 4,
+    "closingSoonCount": 0,
+    "totalValueUSD": 11580000,
+    "avgValueUSD": 2895000,
+    "sectorsDistribution": {
+      "it_software": 2,
+      "consulting_services": 1,
+      "transport_logistics": 1
+    }
+  },
+  "JP": {
+    "code": "JP",
+    "name": "Japan",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 1,
+    "totalValueUSD": 6780000,
+    "avgValueUSD": 2260000,
+    "sectorsDistribution": {
+      "it_software": 1,
+      "urban_smart_city": 1,
+      "transport_logistics": 1
+    }
+  },
+  "KR": {
+    "code": "KR",
+    "name": "South Korea",
+    "tendersCount": 3,
+    "openCount": 2,
+    "closingSoonCount": 0,
+    "totalValueUSD": 5630000,
+    "avgValueUSD": 1876667,
+    "sectorsDistribution": {
+      "urban_smart_city": 1,
+      "manufacturing_supplies": 2
+    }
+  },
+  "AU": {
+    "code": "AU",
+    "name": "Australia",
+    "tendersCount": 4,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 64900000,
+    "avgValueUSD": 16225000,
+    "sectorsDistribution": {
+      "civil_works": 2,
+      "transport_logistics": 1,
+      "consulting_services": 1
+    }
+  },
+  "NZ": {
+    "code": "NZ",
+    "name": "New Zealand",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 18700000,
+    "avgValueUSD": 6233333,
+    "sectorsDistribution": {
+      "energy_power": 2,
+      "civil_works": 1
+    }
+  },
+  "CA": {
+    "code": "CA",
+    "name": "Canada",
+    "tendersCount": 5,
+    "openCount": 5,
+    "closingSoonCount": 1,
+    "totalValueUSD": 24660000,
+    "avgValueUSD": 4932000,
+    "sectorsDistribution": {
+      "urban_smart_city": 1,
+      "water_sanitation": 1,
+      "healthcare": 1,
+      "it_software": 1,
+      "transport_logistics": 1
+    }
+  },
+  "BR": {
+    "code": "BR",
+    "name": "Brazil",
+    "tendersCount": 6,
+    "openCount": 6,
+    "closingSoonCount": 0,
+    "totalValueUSD": 38800000,
+    "avgValueUSD": 6466667,
+    "sectorsDistribution": {
+      "urban_smart_city": 1,
+      "civil_works": 1,
+      "it_software": 2,
+      "energy_power": 1,
+      "agriculture": 1
+    }
+  },
+  "MX": {
+    "code": "MX",
+    "name": "Mexico",
+    "tendersCount": 5,
+    "openCount": 5,
+    "closingSoonCount": 1,
+    "totalValueUSD": 41100000,
+    "avgValueUSD": 8220000,
+    "sectorsDistribution": {
+      "agriculture": 1,
+      "energy_power": 2,
+      "urban_smart_city": 1,
+      "civil_works": 1
+    }
+  },
+  "CL": {
+    "code": "CL",
+    "name": "Chile",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 6200000,
+    "avgValueUSD": 2066667,
+    "sectorsDistribution": {
+      "transport_logistics": 1,
+      "healthcare": 2
+    }
+  },
+  "ZA": {
+    "code": "ZA",
+    "name": "South Africa",
+    "tendersCount": 4,
+    "openCount": 4,
+    "closingSoonCount": 1,
+    "totalValueUSD": 12280000,
+    "avgValueUSD": 3070000,
+    "sectorsDistribution": {
+      "it_software": 2,
+      "telecom": 1,
+      "education": 1
+    }
+  },
+  "NG": {
+    "code": "NG",
+    "name": "Nigeria",
+    "tendersCount": 6,
+    "openCount": 6,
+    "closingSoonCount": 0,
+    "totalValueUSD": 33940000,
+    "avgValueUSD": 5656667,
+    "sectorsDistribution": {
+      "energy_power": 2,
+      "water_sanitation": 2,
+      "consulting_services": 1,
+      "healthcare": 1
+    }
+  },
+  "KE": {
+    "code": "KE",
+    "name": "Kenya",
+    "tendersCount": 5,
+    "openCount": 4,
+    "closingSoonCount": 0,
+    "totalValueUSD": 75800000,
+    "avgValueUSD": 15160000,
+    "sectorsDistribution": {
+      "it_software": 2,
+      "civil_works": 1,
+      "telecom": 2
+    }
+  },
+  "GH": {
+    "code": "GH",
+    "name": "Ghana",
+    "tendersCount": 4,
+    "openCount": 4,
+    "closingSoonCount": 1,
+    "totalValueUSD": 5640000,
+    "avgValueUSD": 1410000,
+    "sectorsDistribution": {
+      "healthcare": 1,
+      "water_sanitation": 1,
+      "energy_power": 1,
+      "defence_security": 1
+    }
+  },
+  "TZ": {
+    "code": "TZ",
+    "name": "Tanzania",
+    "tendersCount": 4,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 12060000,
+    "avgValueUSD": 3015000,
+    "sectorsDistribution": {
+      "water_sanitation": 1,
+      "telecom": 1,
+      "it_software": 1,
+      "agriculture": 1
+    }
+  },
+  "ET": {
+    "code": "ET",
+    "name": "Ethiopia",
+    "tendersCount": 4,
+    "openCount": 4,
+    "closingSoonCount": 0,
+    "totalValueUSD": 24830000,
+    "avgValueUSD": 6207500,
+    "sectorsDistribution": {
+      "transport_logistics": 1,
+      "telecom": 1,
+      "civil_works": 1,
+      "healthcare": 1
+    }
+  },
+  "EG": {
+    "code": "EG",
+    "name": "Egypt",
+    "tendersCount": 3,
+    "openCount": 2,
+    "closingSoonCount": 0,
+    "totalValueUSD": 17290000,
+    "avgValueUSD": 5763333,
+    "sectorsDistribution": {
+      "civil_works": 1,
+      "telecom": 1,
+      "agriculture": 1
+    }
+  },
+  "MA": {
+    "code": "MA",
+    "name": "Morocco",
+    "tendersCount": 3,
+    "openCount": 2,
+    "closingSoonCount": 0,
+    "totalValueUSD": 47200000,
+    "avgValueUSD": 15733333,
+    "sectorsDistribution": {
+      "defence_security": 1,
+      "civil_works": 2
+    }
+  },
+  "ID": {
+    "code": "ID",
+    "name": "Indonesia",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 17700000,
+    "avgValueUSD": 5900000,
+    "sectorsDistribution": {
+      "energy_power": 1,
+      "manufacturing_supplies": 2
+    }
+  },
+  "MY": {
+    "code": "MY",
+    "name": "Malaysia",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 11440000,
+    "avgValueUSD": 3813333,
+    "sectorsDistribution": {
+      "consulting_services": 1,
+      "civil_works": 2
+    }
+  },
+  "TH": {
+    "code": "TH",
+    "name": "Thailand",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 2690000,
+    "avgValueUSD": 896667,
+    "sectorsDistribution": {
+      "consulting_services": 1,
+      "education": 1,
+      "it_software": 1
+    }
+  },
+  "VN": {
+    "code": "VN",
+    "name": "Vietnam",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 5090000,
+    "avgValueUSD": 1696667,
+    "sectorsDistribution": {
+      "agriculture": 1,
+      "water_sanitation": 2
+    }
+  },
+  "PH": {
+    "code": "PH",
+    "name": "Philippines",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 10500000,
+    "avgValueUSD": 3500000,
+    "sectorsDistribution": {
+      "education": 2,
+      "it_software": 1
+    }
+  },
+  "BD": {
+    "code": "BD",
+    "name": "Bangladesh",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 1,
+    "totalValueUSD": 8100000,
+    "avgValueUSD": 2700000,
+    "sectorsDistribution": {
+      "transport_logistics": 1,
+      "agriculture": 2
+    }
+  },
+  "LK": {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 12000000,
+    "avgValueUSD": 4000000,
+    "sectorsDistribution": {
+      "civil_works": 1,
+      "it_software": 1,
+      "healthcare": 1
+    }
+  },
+  "NP": {
+    "code": "NP",
+    "name": "Nepal",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 15400000,
+    "avgValueUSD": 5133333,
+    "sectorsDistribution": {
+      "energy_power": 1,
+      "water_sanitation": 1,
+      "transport_logistics": 1
+    }
+  },
+  "PK": {
+    "code": "PK",
+    "name": "Pakistan",
+    "tendersCount": 3,
+    "openCount": 2,
+    "closingSoonCount": 0,
+    "totalValueUSD": 28720000,
+    "avgValueUSD": 9573333,
+    "sectorsDistribution": {
+      "energy_power": 1,
+      "consulting_services": 1,
+      "it_software": 1
+    }
+  },
+  "TR": {
+    "code": "TR",
+    "name": "Türkiye",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 19200000,
+    "avgValueUSD": 6400000,
+    "sectorsDistribution": {
+      "manufacturing_supplies": 1,
+      "civil_works": 1,
+      "it_software": 1
+    }
+  },
+  "KZ": {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "tendersCount": 3,
+    "openCount": 3,
+    "closingSoonCount": 0,
+    "totalValueUSD": 26470000,
+    "avgValueUSD": 8823333,
+    "sectorsDistribution": {
+      "energy_power": 3
+    }
+  }
+}

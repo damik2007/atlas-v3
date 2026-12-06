@@ -1,0 +1,8 @@
+flowchart TD
+    Client["Client Browser (React 18 + SPA Router)"]
+    CDN["Cloudflare Pages Anycast CDN"]
+    API["Azure App Service (Node.js 22 LTS Basic B1)"]
+    DB[("MongoDB Atlas M0 Replica Set")]
+    Client -->|HTTPS / Assets| CDN
+    Client -->|REST API / JWT| API
+    API -->|Mongoose / Wire Protocol| DB

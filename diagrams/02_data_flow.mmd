@@ -1,0 +1,5 @@
+flowchart LR
+    Data["@data (Catalog, Tenders, Laws)"] --> Engine["@engine (Pure Functions)"]
+    Company["User Company Profile"] --> Engine
+    Engine --> State["Zustand Client Store"]
+    State --> UI["Presentation Pages (@pages)"]

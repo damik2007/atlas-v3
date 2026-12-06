@@ -1,0 +1,696 @@
+[
+  {
+    "term": "tender",
+    "plain": "A public or private invitation to firms to offer prices and terms for a job.",
+    "example": "A city invites tenders to build a $2M road bridge.",
+    "aliases": [
+      "tenders",
+      "invitation to bid",
+      "ITT"
+    ]
+  },
+  {
+    "term": "bid",
+    "plain": "Your formal offer to do the job at a stated price and on stated terms.",
+    "example": "Your bid for the laptops is $1.3M with a three-year warranty.",
+    "aliases": [
+      "bids",
+      "offer",
+      "proposal"
+    ]
+  },
+  {
+    "term": "bidder",
+    "plain": "A company that submits a bid for a tender.",
+    "example": "Seven bidders competed for the $900,000 software contract.",
+    "aliases": [
+      "bidders",
+      "tenderer"
+    ]
+  },
+  {
+    "term": "EMD",
+    "plain": "Earnest Money Deposit: a refundable deposit that shows you are serious about your bid.",
+    "example": "A $2M tender may ask for an EMD of $40,000.",
+    "aliases": [
+      "earnest money deposit",
+      "earnest money"
+    ]
+  },
+  {
+    "term": "bid security",
+    "plain": "Money or a bank guarantee given with your bid, kept if you withdraw after winning.",
+    "example": "Bid security of 2% on a $500,000 job is $10,000.",
+    "aliases": [
+      "tender security",
+      "bid bond"
+    ]
+  },
+  {
+    "term": "performance security",
+    "plain": "A deposit or guarantee you give after winning to prove you will finish the job properly.",
+    "example": "Performance security of 5% on a $3M contract is $150,000.",
+    "aliases": [
+      "performance guarantee",
+      "performance bond"
+    ]
+  },
+  {
+    "term": "QCBS",
+    "plain": "Quality and Cost Based Selection: bids get marks for quality and for price, and the best total wins.",
+    "example": "With weights of 70% quality and 30% price, a strong team can beat the cheapest bid.",
+    "aliases": [
+      "quality and cost based selection",
+      "quality-cost based selection"
+    ]
+  },
+  {
+    "term": "L1",
+    "plain": "The lowest-priced valid bid, often called L1 in Indian tenders.",
+    "example": "Three valid bids of $90k, $95k and $99k make the $90k bidder L1.",
+    "aliases": [
+      "lowest bidder",
+      "L-1"
+    ]
+  },
+  {
+    "term": "liquidated damages",
+    "plain": "A fixed penalty for each week you deliver late, agreed in the contract.",
+    "example": "At 0.5% a week, ten weeks late on a $1M job costs $50,000.",
+    "aliases": [
+      "LD",
+      "LDs",
+      "delay penalty"
+    ]
+  },
+  {
+    "term": "turnover",
+    "plain": "The total sales your company made in a year, as shown in audited accounts.",
+    "example": "Turnover of $4M, $3.6M and $2.9M gives an average of about $3.5M.",
+    "aliases": [
+      "annual turnover",
+      "average turnover"
+    ]
+  },
+  {
+    "term": "net worth",
+    "plain": "What your company owns minus what it owes.",
+    "example": "Assets of $5M and debts of $3.1M give a net worth of $1.9M.",
+    "aliases": [
+      "networth"
+    ]
+  },
+  {
+    "term": "JV",
+    "plain": "Joint venture: two or more firms bid together as one team.",
+    "example": "A $4.8M job may be won by two firms as a JV, each bringing half the experience.",
+    "aliases": [
+      "joint venture",
+      "JVs"
+    ]
+  },
+  {
+    "term": "consortium",
+    "plain": "A group of firms bidding together, much like a joint venture.",
+    "example": "A consortium of three firms combined turnover to meet a $9M requirement.",
+    "aliases": [
+      "consortia"
+    ]
+  },
+  {
+    "term": "MSME",
+    "plain": "Micro, Small and Medium Enterprise: a small business, as defined by size in each country.",
+    "example": "An MSME may get a $0 bid deposit and extra marks in some tenders.",
+    "aliases": [
+      "SME",
+      "small business",
+      "small enterprise"
+    ]
+  },
+  {
+    "term": "Udyam",
+    "plain": "The Indian online registration that proves your firm is an MSME.",
+    "example": "Upload your Udyam certificate with the bid to claim a 15% price preference.",
+    "aliases": [
+      "Udyam registration"
+    ]
+  },
+  {
+    "term": "pre-bid meeting",
+    "plain": "A meeting before the deadline where buyers answer bidders' questions.",
+    "example": "A pre-bid meeting held 14 days before a 30-day deadline leaves time to adjust your bid.",
+    "aliases": [
+      "pre-bid conference",
+      "pre-bid"
+    ]
+  },
+  {
+    "term": "corrigendum",
+    "plain": "An official change to the tender documents after they are published.",
+    "example": "Corrigendum 2 extended the deadline by 7 days and raised the quantity by 100 units.",
+    "aliases": [
+      "corrigenda",
+      "amendment"
+    ]
+  },
+  {
+    "term": "addendum",
+    "plain": "An added page that changes or clarifies the tender documents.",
+    "example": "Addendum 1 changed the required warranty from 2 to 3 years.",
+    "aliases": [
+      "addenda"
+    ]
+  },
+  {
+    "term": "technical bid",
+    "plain": "The part of your bid that shows how you will do the work and that you are qualified.",
+    "example": "A technical bid may be 60 pages with CVs, plans and certificates.",
+    "aliases": [
+      "technical proposal",
+      "technical envelope"
+    ]
+  },
+  {
+    "term": "financial bid",
+    "plain": "The part of your bid that states your price.",
+    "example": "Your financial bid of $1.24M is opened only if your technical bid passes.",
+    "aliases": [
+      "price bid",
+      "commercial bid",
+      "financial proposal"
+    ]
+  },
+  {
+    "term": "EOI",
+    "plain": "Expression of Interest: a short note saying you want to take part, often before a full tender.",
+    "example": "An EOI asks for a 5-page profile and three past projects.",
+    "aliases": [
+      "expression of interest"
+    ]
+  },
+  {
+    "term": "RFP",
+    "plain": "Request for Proposal: the buyer describes a problem and asks you to propose a solution and price.",
+    "example": "An RFP for a $700,000 data system asked for a design, timeline and cost.",
+    "aliases": [
+      "request for proposal"
+    ]
+  },
+  {
+    "term": "RFQ",
+    "plain": "Request for Quotation: the buyer asks for prices on clearly described items.",
+    "example": "An RFQ for 50 printers asks only for unit prices and delivery time.",
+    "aliases": [
+      "request for quotation"
+    ]
+  },
+  {
+    "term": "ESPD",
+    "plain": "The standard EU self-declaration form that says you meet the buyer's conditions.",
+    "example": "Fill the ESPD once; only the winner usually sends the 8 proof documents.",
+    "aliases": [
+      "European Single Procurement Document"
+    ]
+  },
+  {
+    "term": "SAM",
+    "plain": "System for Award Management: the US government registration needed before bidding on federal work.",
+    "example": "SAM registration is free but can take about 30 days.",
+    "aliases": [
+      "SAM.gov",
+      "SAM registration"
+    ]
+  },
+  {
+    "term": "set-aside",
+    "plain": "A contract reserved for a type of firm, such as small businesses.",
+    "example": "A $2M IT contract may be set aside for small businesses only.",
+    "aliases": [
+      "set aside",
+      "set-asides"
+    ]
+  },
+  {
+    "term": "standstill",
+    "plain": "A short waiting period after the winner is announced, before the contract is signed.",
+    "example": "A 10-day standstill lets losing bidders ask for reasons or file a challenge.",
+    "aliases": [
+      "standstill period",
+      "waiting period"
+    ]
+  },
+  {
+    "term": "debarment",
+    "plain": "A ban that stops a firm from bidding for a stated time because of misconduct.",
+    "example": "A firm debarred for 3 years cannot bid on bank-funded projects in that time.",
+    "aliases": [
+      "debarred",
+      "blacklisting"
+    ]
+  },
+  {
+    "term": "in-country value",
+    "plain": "A score for how much of your spending stays in the country you are selling to.",
+    "example": "An ICV score of 40% means 40 cents of each dollar is spent locally.",
+    "aliases": [
+      "ICV",
+      "local value added"
+    ]
+  },
+  {
+    "term": "past performance",
+    "plain": "How well you did on earlier jobs, judged from references and records.",
+    "example": "Three references rating you 4 out of 5 can lift your score by 10 marks.",
+    "aliases": [
+      "past experience",
+      "track record"
+    ]
+  },
+  {
+    "term": "similar work",
+    "plain": "Earlier projects close in type and size to the tender, used to prove experience.",
+    "example": "A $1.8M smart-city IT job counts as similar work for a $2.6M tender.",
+    "aliases": [
+      "similar projects",
+      "similar project"
+    ]
+  },
+  {
+    "term": "e-procurement",
+    "plain": "Buying and selling through an online government system instead of paper.",
+    "example": "On an e-procurement portal you upload bids until 3 pm on the due date.",
+    "aliases": [
+      "e-tendering",
+      "e-GP",
+      "eprocurement"
+    ]
+  },
+  {
+    "term": "bid validity",
+    "plain": "The number of days your bid price must stay open for acceptance after the deadline.",
+    "example": "A 120-day bid validity means your price cannot change for four months.",
+    "aliases": [
+      "validity period",
+      "validity of bid"
+    ]
+  },
+  {
+    "term": "buyer estimate",
+    "plain": "The price the buyer expects the job to cost, sometimes kept private.",
+    "example": "A buyer estimate of $1M and a winning bid of $0.9M means a 10% discount.",
+    "aliases": [
+      "engineer's estimate",
+      "estimated value"
+    ]
+  },
+  {
+    "term": "lot",
+    "plain": "One part of a big tender that you can bid for separately.",
+    "example": "A $12M works tender split into 4 lots lets a $3M firm bid for one lot.",
+    "aliases": [
+      "lots",
+      "package"
+    ]
+  },
+  {
+    "term": "open tender",
+    "plain": "A tender advertised to everyone, where any eligible firm may bid.",
+    "example": "An open tender for $500,000 of laptops drew 11 bids.",
+    "aliases": [
+      "open procedure",
+      "competitive bidding"
+    ]
+  },
+  {
+    "term": "limited tender",
+    "plain": "A tender sent to a short list of invited firms only.",
+    "example": "A limited tender went to 5 approved suppliers.",
+    "aliases": [
+      "restricted tender",
+      "invited tender"
+    ]
+  },
+  {
+    "term": "single source",
+    "plain": "Buying from one supplier without competition, allowed only for stated reasons.",
+    "example": "A $200,000 spare-part order from the only maker is a single-source purchase.",
+    "aliases": [
+      "single-source",
+      "sole source",
+      "direct award"
+    ]
+  },
+  {
+    "term": "two-stage tender",
+    "plain": "A tender with a first round to shortlist firms and a second round for detailed priced offers.",
+    "example": "Ten firms entered stage one and four were invited to stage two.",
+    "aliases": [
+      "two stage",
+      "two-stage bidding"
+    ]
+  },
+  {
+    "term": "least-cost selection",
+    "plain": "The contract goes to the lowest price among firms that pass the quality check.",
+    "example": "Of four firms that passed, the $480,000 offer won under least-cost selection.",
+    "aliases": [
+      "LCS",
+      "lowest cost selection"
+    ]
+  },
+  {
+    "term": "two-envelope system",
+    "plain": "You send technical papers and price in separate envelopes; price is opened only if you pass the technical check.",
+    "example": "Price envelopes were opened for 3 of the 8 bidders.",
+    "aliases": [
+      "two envelope",
+      "two-cover"
+    ]
+  },
+  {
+    "term": "empanelment",
+    "plain": "Being placed on a list of approved suppliers for repeat work.",
+    "example": "Empanelment for 3 years lets you take orders without a new tender each time.",
+    "aliases": [
+      "empanelled",
+      "approved supplier list"
+    ]
+  },
+  {
+    "term": "letter of award",
+    "plain": "The buyer's letter saying you won, before the contract is signed.",
+    "example": "You have 14 days from the letter of award to give the performance security.",
+    "aliases": [
+      "LoA",
+      "notification of award",
+      "award letter"
+    ]
+  },
+  {
+    "term": "retention money",
+    "plain": "A small share of each payment held back until the work is proven sound.",
+    "example": "5% retention on a $1M contract holds back $50,000 until defects are fixed.",
+    "aliases": [
+      "retention"
+    ]
+  },
+  {
+    "term": "defect liability period",
+    "plain": "The time after completion when you must fix faults at your own cost.",
+    "example": "A 12-month defect liability period starts on the completion date.",
+    "aliases": [
+      "DLP",
+      "warranty period"
+    ]
+  },
+  {
+    "term": "bill of quantities",
+    "plain": "A priced list of every item and amount of work in a construction tender.",
+    "example": "Your bill of quantities lists 1,200 m of pipe at $18 per metre.",
+    "aliases": [
+      "BoQ",
+      "BOQ"
+    ]
+  },
+  {
+    "term": "scope of work",
+    "plain": "The exact list of what the winner must do.",
+    "example": "The scope of work covers 40 villages and 3 years of maintenance.",
+    "aliases": [
+      "SOW",
+      "work scope"
+    ]
+  },
+  {
+    "term": "terms of reference",
+    "plain": "The document that sets out the goals, tasks and outputs of a consulting job.",
+    "example": "The terms of reference ask for 3 reports in 8 months.",
+    "aliases": [
+      "ToR",
+      "TOR"
+    ]
+  },
+  {
+    "term": "shortlisting",
+    "plain": "Choosing the best few firms from many expressions of interest.",
+    "example": "Twelve firms applied and the buyer shortlisted five.",
+    "aliases": [
+      "short-listing",
+      "shortlist"
+    ]
+  },
+  {
+    "term": "responsive bid",
+    "plain": "A bid that meets all the rules and requirements in the tender.",
+    "example": "A bid that leaves out a mandatory certificate is not a responsive bid.",
+    "aliases": [
+      "responsive",
+      "compliant bid"
+    ]
+  },
+  {
+    "term": "evaluation criteria",
+    "plain": "The rules and marks the buyer uses to judge bids.",
+    "example": "Criteria: 60 marks for the technical plan, 25 for experience and 15 for the team.",
+    "aliases": [
+      "award criteria",
+      "scoring criteria"
+    ]
+  },
+  {
+    "term": "price preference",
+    "plain": "A discount applied when comparing prices, to favour certain firms such as local ones.",
+    "example": "With a 15% price preference, a $100,000 local bid is compared as $85,000.",
+    "aliases": [
+      "preference margin",
+      "purchase preference"
+    ]
+  },
+  {
+    "term": "local content",
+    "plain": "The share of a product or service that is made or done inside the country.",
+    "example": "Local content of 40% means 40% of the value is added locally.",
+    "aliases": [
+      "local content requirement",
+      "domestic content"
+    ]
+  },
+  {
+    "term": "local entity",
+    "plain": "A company or branch registered in the country where you are bidding.",
+    "example": "A foreign firm may need a local entity to sign a $3M Gulf contract.",
+    "aliases": [
+      "local registration",
+      "local presence"
+    ]
+  },
+  {
+    "term": "power of attorney",
+    "plain": "A signed letter allowing a named person to sign for your company.",
+    "example": "The bid was signed by the finance director under a power of attorney.",
+    "aliases": [
+      "authority letter",
+      "POA"
+    ]
+  },
+  {
+    "term": "digital signature certificate",
+    "plain": "An electronic ID used to sign and submit bids online.",
+    "example": "Your digital signature certificate must be valid on the 15th, the deadline day.",
+    "aliases": [
+      "DSC",
+      "e-signature"
+    ]
+  },
+  {
+    "term": "bank guarantee",
+    "plain": "A promise from your bank to pay the buyer if you break the contract terms.",
+    "example": "A $60,000 bank guarantee costs maybe $600 a year in bank fees.",
+    "aliases": [
+      "BG",
+      "guarantee"
+    ]
+  },
+  {
+    "term": "bid rigging",
+    "plain": "Secret agreements between bidders to fix prices or take turns winning, which is illegal.",
+    "example": "Three firms agreeing to bid $1M, $1.1M and $1.2M is bid rigging.",
+    "aliases": [
+      "collusion",
+      "cartel",
+      "collusive bidding"
+    ]
+  },
+  {
+    "term": "conflict of interest",
+    "plain": "A situation where a bidder has a link that could unfairly help it win.",
+    "example": "A firm that wrote the tender specifications cannot also bid on the $2M job.",
+    "aliases": [
+      "COI",
+      "conflicting interests"
+    ]
+  },
+  {
+    "term": "tender fee",
+    "plain": "A fee paid to download or enter a tender, usually not refunded.",
+    "example": "The tender fee of $120 is paid online before the deadline.",
+    "aliases": [
+      "document fee",
+      "bid document fee"
+    ]
+  },
+  {
+    "term": "price variation clause",
+    "plain": "A contract term that adjusts the price if costs such as steel or labour change.",
+    "example": "Steel up by 12% may raise the contract price by $24,000 under the clause.",
+    "aliases": [
+      "price adjustment",
+      "escalation clause"
+    ]
+  },
+  {
+    "term": "lump sum contract",
+    "plain": "A contract with one fixed price for the whole job.",
+    "example": "A lump sum of $750,000 does not change if your costs rise.",
+    "aliases": [
+      "fixed price contract",
+      "lumpsum"
+    ]
+  },
+  {
+    "term": "unit rate contract",
+    "plain": "A contract that pays a set price per unit of work done.",
+    "example": "At $18 per metre, 1,000 metres of pipe is paid $18,000.",
+    "aliases": [
+      "item rate contract",
+      "unit price contract"
+    ]
+  },
+  {
+    "term": "bid opening",
+    "plain": "The moment when sealed or online bids are opened and prices are read out.",
+    "example": "Bids were opened at 3:30 pm and six prices were read out.",
+    "aliases": [
+      "tender opening",
+      "opening of bids"
+    ]
+  },
+  {
+    "term": "pre-qualification",
+    "plain": "A first check where firms prove they are fit to bid before a full tender.",
+    "example": "Of 14 firms, 6 passed pre-qualification and were invited to bid.",
+    "aliases": [
+      "prequalification",
+      "PQ"
+    ]
+  },
+  {
+    "term": "joint and several liability",
+    "plain": "Each partner in a joint bid is responsible for the whole contract, not just its own part.",
+    "example": "If one partner fails, the other may have to finish the full $4M job.",
+    "aliases": [
+      "joint liability",
+      "several liability"
+    ]
+  },
+  {
+    "term": "subcontracting",
+    "plain": "Hiring another firm to do part of the work you won.",
+    "example": "You may subcontract up to 30% of a $2M job if the buyer approves.",
+    "aliases": [
+      "subcontractor",
+      "sub-contracting"
+    ]
+  },
+  {
+    "term": "mobilisation advance",
+    "plain": "An early payment to help you start the work, usually backed by a bank guarantee.",
+    "example": "A 10% mobilisation advance on a $3M contract is $300,000.",
+    "aliases": [
+      "advance payment",
+      "mobilization advance"
+    ]
+  },
+  {
+    "term": "tender portal",
+    "plain": "The website where a buyer publishes tenders and receives bids.",
+    "example": "Register on the tender portal at least a week before the deadline.",
+    "aliases": [
+      "portal",
+      "e-tender portal"
+    ]
+  },
+  {
+    "term": "GeM",
+    "plain": "Government e-Marketplace: India's online marketplace for government buying.",
+    "example": "A seller on GeM can list laptops and receive orders directly.",
+    "aliases": [
+      "Government e-Marketplace",
+      "gem portal"
+    ]
+  },
+  {
+    "term": "TED",
+    "plain": "Tenders Electronic Daily: the EU's online journal of public tenders.",
+    "example": "A $300,000 service tender in Germany is advertised on TED.",
+    "aliases": [
+      "Tenders Electronic Daily"
+    ]
+  },
+  {
+    "term": "framework agreement",
+    "plain": "A deal with one or more suppliers to provide goods or services at agreed prices over a period.",
+    "example": "A 4-year framework agreement for laptops lets each ministry order as needed.",
+    "aliases": [
+      "framework contract",
+      "rate contract"
+    ]
+  },
+  {
+    "term": "bidder eligibility",
+    "plain": "The set of conditions a firm must meet to be allowed to bid.",
+    "example": "Eligibility includes $2M average turnover and 3 similar projects.",
+    "aliases": [
+      "eligibility",
+      "eligibility criteria"
+    ]
+  },
+  {
+    "term": "abnormally low tender",
+    "plain": "A price so low that the buyer doubts you can deliver at that cost.",
+    "example": "A bid 40% below the next lowest may be treated as abnormally low.",
+    "aliases": [
+      "abnormally low bid",
+      "unrealistically low bid"
+    ]
+  },
+  {
+    "term": "funding source",
+    "plain": "Where the money for the project comes from, such as the national budget or a development bank.",
+    "example": "A $9M water project funded by a development bank follows the bank's rules.",
+    "aliases": [
+      "source of funds",
+      "financed by"
+    ]
+  },
+  {
+    "term": "development bank",
+    "plain": "A bank that lends to governments for projects, such as roads and water, and sets its own tender rules.",
+    "example": "A development bank loan of $20M pays for a rural roads programme.",
+    "aliases": [
+      "multilateral bank",
+      "MDB",
+      "World Bank",
+      "ADB",
+      "AfDB"
+    ]
+  },
+  {
+    "term": "win probability",
+    "plain": "An estimate of your chance of winning based on how similar past tenders ended.",
+    "example": "Past results show a 14% chance, based on 62 similar awards.",
+    "aliases": [
+      "chance of winning"
+    ]
+  }
+]

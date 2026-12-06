@@ -1,0 +1,81 @@
+/* Home page layout: the three-step strip with a dotted route line, and the closing-soon cards. */
+.hm-greet { padding-block: var(--s-5) var(--s-4); }
+.hm-greet h1 { margin-bottom: var(--s-3); }
+.hm-steps { display: grid; gap: var(--s-4); grid-template-columns: 1fr; margin: var(--s-5) 0 var(--s-7); }
+@media (min-width: 768px) { .hm-steps { grid-template-columns: repeat(3, 1fr); gap: var(--s-6); } }
+.hm-step { position: relative; display: grid; gap: var(--s-2); align-content: start; padding: var(--s-4) var(--s-4) var(--s-5); text-decoration: none; color: var(--ink); background: var(--surface); border: 1.5px solid var(--ink); border-radius: var(--r-3); transition: transform var(--t-fast) var(--ease), box-shadow var(--t-fast) var(--ease); }
+.hm-step:hover { transform: translateY(-2px); box-shadow: var(--sh-2); }
+.hm-step__n { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font-family: var(--font-head); font-weight: 700; border: 1.5px solid var(--ink); }
+.hm-step__t { font-family: var(--font-head); font-size: var(--fs-3); font-weight: 600; line-height: 1.2; }
+.hm-step__d { color: var(--ink-2); font-size: var(--fs-1); }
+.hm-step__go { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: var(--fs-1); margin-top: var(--s-2); }
+@media (min-width: 768px) { .hm-step:not(:last-child)::after { content: ""; position: absolute; top: 36px; left: 100%; width: var(--s-6); border-top: 2px dotted var(--ink-3); } }
+.hm-hero {
+  min-height: 320px;
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: var(--r-3);
+  border: 1px solid var(--line);
+  background: var(--map-sea);
+}
+.hm-hero .d4-hero {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 320px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+}
+.hm-hero-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  text-decoration: none;
+  cursor: pointer;
+}
+.hm-hero-badge {
+  position: absolute;
+  bottom: var(--s-3);
+  right: var(--s-3);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--r-2);
+  font-size: var(--fs-1);
+  font-weight: 600;
+  box-shadow: var(--sh-1);
+  transition: all var(--t-fast) var(--ease);
+  pointer-events: auto;
+  z-index: 2;
+}
+.hm-hero-link:hover .hm-hero-badge {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--ink);
+  transform: translateY(-1px);
+  box-shadow: var(--sh-2);
+}
+.hm-hero .scene-container {
+  max-width: 100% !important;
+}
+.hm-change li { display: grid; grid-template-columns: auto 1fr auto; gap: var(--s-3); align-items: center; padding: var(--s-3) 0; border-bottom: 1px solid var(--line); }
+.hm-change ul { list-style: none; padding: 0; margin: var(--s-3) 0 0; }
+.hm-card { display: grid; gap: var(--s-2); align-content: start; padding: var(--s-4); }
+.hm-card h3 { font-size: var(--fs-2); margin: 0; }
+.hm-card h3 a { text-decoration: none; }
+.hm-card h3 a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+.hm-note { display: grid; gap: var(--s-3); }

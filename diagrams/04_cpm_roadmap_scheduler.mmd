@@ -1,0 +1,8 @@
+flowchart LR
+    Start((Tender Announced)) --> Clarify[Clarifications & Query]
+    Clarify --> JV[Form Consortium / JV]
+    Clarify --> Docs[Prepare Technical Specs]
+    JV --> EMD[Issue Bank Guarantee]
+    Docs --> EMD
+    EMD --> Final[Commercial Pricing Review]
+    Final --> Submit((Submission Deadline))

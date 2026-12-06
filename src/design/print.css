@@ -1,0 +1,10 @@
+/* Print: hide navigation and floating controls, black on white, page breaks before <section data-print-break>. */
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --surface: white; --surface-2: white; --ink: black; --ink-2: black; --ink-3: dimgray; --line: gray; --paper-noise: none; }
+  body { background: white !important; color: black !important; font-size: 11pt; }
+  .at-header, .at-tabs, .at-footer__links, .at-next, .at-skip, .at-crumbs, [data-noprint] { display: none !important; }
+  .at-main { padding: 0; min-height: 0; }
+  section[data-print-break] { break-before: page; page-break-before: always; }
+  a { color: black; text-decoration: underline; }
+  .at-card, .at-card--raised { box-shadow: none !important; border: 1px solid gray !important; break-inside: avoid; }
+}

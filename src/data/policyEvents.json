@@ -1,0 +1,1293 @@
+[
+  {
+    "id": "POL-IN-0001",
+    "country": "IN",
+    "title": "Turnover threshold cut for IT tenders",
+    "summary": "Buyers may now ask for about a quarter less average turnover in IT and software tenders. The change aims to let mid-size firms compete for larger digital projects.",
+    "kind": "threshold_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 4,
+    "effectiveInDays": -2,
+    "source": {
+      "name": "Government e-Marketplace (GeM)",
+      "url": "https://gem.gov.in"
+    },
+    "affectedClauseIds": [
+      "CL-IN-GFR-01"
+    ],
+    "affectedSectors": [
+      "it_software"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "IN",
+          "sector": "it_software"
+        },
+        "path": "eligibility.minAvgTurnoverUSD",
+        "op": "multiply",
+        "value": 0.75
+      }
+    ]
+  },
+  {
+    "id": "POL-IN-0002",
+    "country": "IN",
+    "title": "Bid security waived for small goods tenders",
+    "summary": "Goods tenders from central buyers no longer require bid security. Buyers use a signed declaration that the bidder will not withdraw.",
+    "kind": "relaxation",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 20,
+    "effectiveInDays": -15,
+    "source": {
+      "name": "Government e-Marketplace (GeM)",
+      "url": "https://gem.gov.in"
+    },
+    "affectedClauseIds": [
+      "CL-IN-GFR-02"
+    ],
+    "affectedSectors": [],
+    "effects": [
+      {
+        "scope": {
+          "country": "IN",
+          "category": "goods"
+        },
+        "path": "emdUSD",
+        "op": "multiply",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "id": "POL-IN-0003",
+    "country": "IN",
+    "title": "Higher local content for manufactured supplies",
+    "summary": "Manufactured supplies tenders now set a higher local content share for preferred suppliers. Firms below the level may be treated as non-preferred.",
+    "kind": "preference_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 35,
+    "effectiveInDays": -30,
+    "source": {
+      "name": "Government e-Marketplace (GeM)",
+      "url": "https://gem.gov.in"
+    },
+    "affectedClauseIds": [
+      "CL-IN-MII-01"
+    ],
+    "affectedSectors": [
+      "manufacturing_supplies"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "IN",
+          "sector": "manufacturing_supplies"
+        },
+        "path": "eligibility.localContentPct",
+        "op": "set",
+        "value": 50
+      }
+    ]
+  },
+  {
+    "id": "POL-IN-0004",
+    "country": "IN",
+    "title": "New requirement: service-management certification for managed IT services",
+    "summary": "Managed IT services tenders now ask bidders to hold an IT service-management certification such as ISO 20000. Firms without it need to certify or partner.",
+    "kind": "new_requirement",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 6,
+    "effectiveInDays": -1,
+    "source": {
+      "name": "Government e-Marketplace (GeM)",
+      "url": "https://gem.gov.in"
+    },
+    "affectedClauseIds": [
+      "CL-IN-GFR-01"
+    ],
+    "affectedSectors": [
+      "it_software"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "IN",
+          "sector": "it_software",
+          "category": "services"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "add",
+        "value": [
+          "ISO20000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "POL-IN-0005",
+    "country": "IN",
+    "title": "Payment within 30 days for works contracts",
+    "summary": "Works buyers are directed to pay valid running bills within 30 days. Late payment can carry interest.",
+    "kind": "procedure_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 50,
+    "effectiveInDays": -40,
+    "source": {
+      "name": "Government e-Marketplace (GeM)",
+      "url": "https://gem.gov.in"
+    },
+    "affectedClauseIds": [
+      "CL-IN-WORKS-01"
+    ],
+    "affectedSectors": [
+      "civil_works"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "IN",
+          "category": "works"
+        },
+        "path": "paymentDays",
+        "op": "set",
+        "value": 30
+      }
+    ]
+  },
+  {
+    "id": "POL-IN-0006",
+    "country": "IN",
+    "title": "Proposed: higher turnover bar for civil works",
+    "summary": "A draft proposal would raise the average turnover required for civil works tenders by about 30 percent, to improve contractor financial strength.",
+    "kind": "threshold_change",
+    "status": "proposed",
+    "confidence": "reported",
+    "publishedDaysAgo": 9,
+    "effectiveInDays": 60,
+    "source": {
+      "name": "Economic news desk (reported)",
+      "url": "https://gem.gov.in"
+    },
+    "affectedClauseIds": [
+      "CL-IN-GFR-01"
+    ],
+    "affectedSectors": [
+      "civil_works"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "IN",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.minAvgTurnoverUSD",
+        "op": "multiply",
+        "value": 1.3
+      }
+    ]
+  },
+  {
+    "id": "POL-IN-0007",
+    "country": "IN",
+    "title": "Startup preference extended to IT tenders",
+    "summary": "Recognised startups now get the small-firm preference in IT tenders, including relaxed experience rules.",
+    "kind": "preference_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 15,
+    "effectiveInDays": -10,
+    "source": {
+      "name": "Government e-Marketplace (GeM)",
+      "url": "https://gem.gov.in"
+    },
+    "affectedClauseIds": [
+      "CL-IN-MSME-01",
+      "CL-IN-MSME-02"
+    ],
+    "affectedSectors": [
+      "it_software"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "IN",
+          "sector": "it_software"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "POL-IN-0008",
+    "country": "IN",
+    "title": "Repealed: extra local content for civil works",
+    "summary": "An earlier order requiring higher local content in civil works has been withdrawn after buyer feedback.",
+    "kind": "repeal",
+    "status": "repealed",
+    "confidence": "verified",
+    "publishedDaysAgo": 45,
+    "effectiveInDays": -45,
+    "source": {
+      "name": "Government e-Marketplace (GeM)",
+      "url": "https://gem.gov.in"
+    },
+    "affectedClauseIds": [
+      "CL-IN-MII-01"
+    ],
+    "affectedSectors": [
+      "civil_works"
+    ],
+    "effects": []
+  },
+  {
+    "id": "POL-IN-0009",
+    "country": "IN",
+    "title": "Proposed: lower performance security for works",
+    "summary": "A proposal would cut performance security for works contracts to three percent to ease cash flow for contractors.",
+    "kind": "threshold_change",
+    "status": "proposed",
+    "confidence": "reported",
+    "publishedDaysAgo": 12,
+    "effectiveInDays": 90,
+    "source": {
+      "name": "Economic news desk (reported)",
+      "url": "https://gem.gov.in"
+    },
+    "affectedClauseIds": [
+      "CL-IN-GFR-03"
+    ],
+    "affectedSectors": [
+      "civil_works"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "IN",
+          "category": "works"
+        },
+        "path": "performanceSecurityPct",
+        "op": "set",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "id": "POL-IN-0010",
+    "country": "IN",
+    "title": "Class-I local supplier certificate relaxed for telecom services",
+    "summary": "Telecom services tenders now accept quality certification alone, without a separate local supplier certificate, in line with buyer feedback.",
+    "kind": "relaxation",
+    "status": "active",
+    "confidence": "reported",
+    "publishedDaysAgo": 3,
+    "effectiveInDays": -1,
+    "source": {
+      "name": "Economic news desk (reported)",
+      "url": "https://gem.gov.in"
+    },
+    "affectedClauseIds": [
+      "CL-IN-MII-01"
+    ],
+    "affectedSectors": [
+      "telecom"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "IN",
+          "sector": "telecom"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "set",
+        "value": [
+          "ISO9001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "POL-AE-0001",
+    "country": "AE",
+    "title": "Local content and local entity for public IT contracts",
+    "summary": "Public IT contracts now require a share of local content and a UAE-registered entity. Foreign firms need a local partner or branch.",
+    "kind": "new_requirement",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 8,
+    "effectiveInDays": -3,
+    "source": {
+      "name": "Ministry of Finance (UAE)",
+      "url": "https://www.mof.gov.ae"
+    },
+    "affectedClauseIds": [
+      "CL-AE-ICV-01",
+      "CL-GULF-AGENT-01"
+    ],
+    "affectedSectors": [
+      "it_software"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "AE",
+          "sector": "it_software"
+        },
+        "path": "eligibility.localContentPct",
+        "op": "set",
+        "value": 30
+      },
+      {
+        "scope": {
+          "country": "AE",
+          "sector": "it_software"
+        },
+        "path": "eligibility.requiresLocalEntity",
+        "op": "set",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "POL-AE-0002",
+    "country": "AE",
+    "title": "Higher in-country value weighting in civil works",
+    "summary": "Civil works buyers raise the weight given to in-country value in award scoring.",
+    "kind": "preference_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 25,
+    "effectiveInDays": -20,
+    "source": {
+      "name": "Ministry of Finance (UAE)",
+      "url": "https://www.mof.gov.ae"
+    },
+    "affectedClauseIds": [
+      "CL-AE-ICV-01"
+    ],
+    "affectedSectors": [
+      "civil_works"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "AE",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.localContentPct",
+        "op": "set",
+        "value": 40
+      }
+    ]
+  },
+  {
+    "id": "POL-AE-0003",
+    "country": "AE",
+    "title": "Foreign telecom vendors may bid without a local branch",
+    "summary": "Public telecom tenders no longer require foreign vendors to hold a UAE branch at bid stage. A local presence is needed only after award.",
+    "kind": "relaxation",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 6,
+    "effectiveInDays": -4,
+    "source": {
+      "name": "Ministry of Finance (UAE)",
+      "url": "https://www.mof.gov.ae"
+    },
+    "affectedClauseIds": [
+      "CL-GULF-AGENT-01"
+    ],
+    "affectedSectors": [
+      "telecom"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "AE",
+          "sector": "telecom"
+        },
+        "path": "eligibility.requiresLocalEntity",
+        "op": "set",
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": "POL-SA-0001",
+    "country": "SA",
+    "title": "Proposed: regional presence for foreign consultants",
+    "summary": "A draft rule would ask foreign consulting firms to have a regional office to win public advisory contracts.",
+    "kind": "new_requirement",
+    "status": "proposed",
+    "confidence": "reported",
+    "publishedDaysAgo": 7,
+    "effectiveInDays": 120,
+    "source": {
+      "name": "Regional business press (reported)",
+      "url": "https://etimad.sa"
+    },
+    "affectedClauseIds": [
+      "CL-GULF-AGENT-01"
+    ],
+    "affectedSectors": [
+      "consulting_services"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "SA",
+          "sector": "consulting_services"
+        },
+        "path": "eligibility.requiresLocalEntity",
+        "op": "set",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "POL-QA-0001",
+    "country": "QA",
+    "title": "Bid security halved for small contracts",
+    "summary": "Bid security for smaller contracts is cut by half to make it easier for small firms to take part.",
+    "kind": "relaxation",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 30,
+    "effectiveInDays": -25,
+    "source": {
+      "name": "Ministry of Finance (Qatar)",
+      "url": "https://www.mof.gov.qa"
+    },
+    "affectedClauseIds": [
+      "CL-GULF-BOND-01"
+    ],
+    "affectedSectors": [],
+    "effects": [
+      {
+        "scope": {
+          "country": "QA"
+        },
+        "path": "emdUSD",
+        "op": "multiply",
+        "value": 0.5
+      }
+    ]
+  },
+  {
+    "id": "POL-KE-0001",
+    "country": "KE",
+    "title": "Foreign telecom contractors may register locally after award",
+    "summary": "Telecom tenders now let foreign contractors register a local entity after award instead of before bidding.",
+    "kind": "relaxation",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 17,
+    "effectiveInDays": -12,
+    "source": {
+      "name": "Public Procurement Information Portal",
+      "url": "https://tenders.go.ke"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "telecom"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "KE",
+          "sector": "telecom"
+        },
+        "path": "eligibility.requiresLocalEntity",
+        "op": "set",
+        "value": false
+      }
+    ]
+  },
+  {
+    "id": "POL-KE-0002",
+    "country": "KE",
+    "title": "Foreign ICT vendors must register locally",
+    "summary": "Foreign vendors in ICT tenders must now show a registered local entity before award.",
+    "kind": "new_requirement",
+    "status": "active",
+    "confidence": "reported",
+    "publishedDaysAgo": 3,
+    "effectiveInDays": -1,
+    "source": {
+      "name": "East Africa business press (reported)",
+      "url": "https://tenders.go.ke"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "it_software"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "KE",
+          "sector": "it_software"
+        },
+        "path": "eligibility.requiresLocalEntity",
+        "op": "set",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "POL-NG-0001",
+    "country": "NG",
+    "title": "Local content for energy projects",
+    "summary": "Energy tenders now carry a local content share, with scoring points for local sourcing.",
+    "kind": "new_requirement",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 18,
+    "effectiveInDays": -10,
+    "source": {
+      "name": "Bureau of Public Procurement",
+      "url": "https://www.bpp.gov.ng"
+    },
+    "affectedClauseIds": [
+      "CL-GL-JV-01"
+    ],
+    "affectedSectors": [
+      "energy_power"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "NG",
+          "sector": "energy_power"
+        },
+        "path": "eligibility.localContentPct",
+        "op": "set",
+        "value": 35
+      }
+    ]
+  },
+  {
+    "id": "POL-ZA-0001",
+    "country": "ZA",
+    "title": "Preference points extended to goods tenders",
+    "summary": "Goods tenders now use preference points for broad-based ownership.",
+    "kind": "preference_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 55,
+    "effectiveInDays": -45,
+    "source": {
+      "name": "eTenders Portal",
+      "url": "https://www.etenders.gov.za"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [],
+    "effects": []
+  },
+  {
+    "id": "POL-ID-0001",
+    "country": "ID",
+    "title": "Proposed: stricter domestic component for supplies",
+    "summary": "A proposal would raise the required share of domestic components in supply tenders.",
+    "kind": "threshold_change",
+    "status": "proposed",
+    "confidence": "reported",
+    "publishedDaysAgo": 14,
+    "effectiveInDays": 80,
+    "source": {
+      "name": "Southeast Asia trade press (reported)",
+      "url": "https://lpse.lkpp.go.id"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "manufacturing_supplies"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "ID",
+          "sector": "manufacturing_supplies"
+        },
+        "path": "eligibility.localContentPct",
+        "op": "set",
+        "value": 40
+      }
+    ]
+  },
+  {
+    "id": "POL-MY-0001",
+    "country": "MY",
+    "title": "Local company preference in civil works",
+    "summary": "Civil works tenders now favour locally registered companies; foreign firms need a local entity.",
+    "kind": "preference_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 38,
+    "effectiveInDays": -30,
+    "source": {
+      "name": "MyProcurement",
+      "url": "https://myprocurement.treasury.gov.my"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "civil_works"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "MY",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.requiresLocalEntity",
+        "op": "set",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "POL-PH-0001",
+    "country": "PH",
+    "title": "Bid security percentage reduced",
+    "summary": "The percentage of bid security required is lowered to ease access for small contractors.",
+    "kind": "relaxation",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 42,
+    "effectiveInDays": -36,
+    "source": {
+      "name": "PhilGEPS",
+      "url": "https://www.philgeps.gov.ph"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [],
+    "effects": [
+      {
+        "scope": {
+          "country": "PH"
+        },
+        "path": "emdUSD",
+        "op": "multiply",
+        "value": 0.8
+      }
+    ]
+  },
+  {
+    "id": "POL-BD-0001",
+    "country": "BD",
+    "title": "Proposed: longer payment terms",
+    "summary": "A proposal would lengthen payment terms for some contracts to align with new tax withholding steps.",
+    "kind": "procedure_change",
+    "status": "proposed",
+    "confidence": "reported",
+    "publishedDaysAgo": 5,
+    "effectiveInDays": 60,
+    "source": {
+      "name": "South Asia business press (reported)",
+      "url": "https://cptu.gov.bd"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [],
+    "effects": [
+      {
+        "scope": {
+          "country": "BD",
+          "category": "works"
+        },
+        "path": "paymentDays",
+        "op": "multiply",
+        "value": 1.2
+      }
+    ]
+  },
+  {
+    "id": "POL-SG-0001",
+    "country": "SG",
+    "title": "Security certification for government IT",
+    "summary": "Government IT tenders now require information-security certification.",
+    "kind": "new_requirement",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 16,
+    "effectiveInDays": -10,
+    "source": {
+      "name": "GeBIZ",
+      "url": "https://www.gebiz.gov.sg"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "it_software"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "SG",
+          "sector": "it_software"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "add",
+        "value": [
+          "ISO27001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "POL-JP-0001",
+    "country": "JP",
+    "title": "Expanded small-firm set-aside for goods",
+    "summary": "Central buyers raise the share of goods purchases reserved for small firms.",
+    "kind": "preference_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 48,
+    "effectiveInDays": -40,
+    "source": {
+      "name": "Government Electronic Procurement Portal",
+      "url": "https://www.p-portal.go.jp"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [],
+    "effects": []
+  },
+  {
+    "id": "POL-KR-0001",
+    "country": "KR",
+    "title": "Repealed: cap on foreign participation in some supplies",
+    "summary": "A cap on foreign participation in certain supply tenders has been repealed.",
+    "kind": "repeal",
+    "status": "repealed",
+    "confidence": "verified",
+    "publishedDaysAgo": 36,
+    "effectiveInDays": -36,
+    "source": {
+      "name": "KONEPS",
+      "url": "https://www.g2b.go.kr"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "manufacturing_supplies"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "KR",
+          "sector": "manufacturing_supplies"
+        },
+        "path": "eligibility.allowedCountries",
+        "op": "set",
+        "value": []
+      }
+    ]
+  },
+  {
+    "id": "POL-AU-0001",
+    "country": "AU",
+    "title": "Participation target for local firms in works",
+    "summary": "Large works tenders now ask bidders to commit to a share of work for local small firms.",
+    "kind": "preference_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 29,
+    "effectiveInDays": -22,
+    "source": {
+      "name": "AusTender",
+      "url": "https://www.tenders.gov.au"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "civil_works"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "AU",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "POL-CA-0001",
+    "country": "CA",
+    "title": "Proposed: supplier code of conduct requirement",
+    "summary": "A draft policy would require suppliers to accept a code of conduct on labour and ethics.",
+    "kind": "new_requirement",
+    "status": "proposed",
+    "confidence": "reported",
+    "publishedDaysAgo": 11,
+    "effectiveInDays": 100,
+    "source": {
+      "name": "Canadian procurement news (reported)",
+      "url": "https://canadabuys.canada.ca"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [],
+    "effects": []
+  },
+  {
+    "id": "POL-BR-0001",
+    "country": "BR",
+    "title": "IT service-management certificate no longer required for public IT tenders",
+    "summary": "Public IT tenders drop the separate IT service-management certificate requirement and rely on quality certification and past work.",
+    "kind": "relaxation",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 19,
+    "effectiveInDays": -12,
+    "source": {
+      "name": "Compras Governamentais",
+      "url": "https://www.comprasnet.gov.br"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "it_software"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "BR",
+          "sector": "it_software"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "set",
+        "value": [
+          "ISO9001"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "POL-MX-0001",
+    "country": "MX",
+    "title": "Proposed: local content in energy tenders",
+    "summary": "A proposal would set a local content share in energy tenders.",
+    "kind": "new_requirement",
+    "status": "proposed",
+    "confidence": "reported",
+    "publishedDaysAgo": 10,
+    "effectiveInDays": 90,
+    "source": {
+      "name": "Latin America trade press (reported)",
+      "url": "https://comprasmx.buengobierno.gob.mx"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "energy_power"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "MX",
+          "sector": "energy_power"
+        },
+        "path": "eligibility.localContentPct",
+        "op": "set",
+        "value": 30
+      }
+    ]
+  },
+  {
+    "id": "POL-TR-0001",
+    "country": "TR",
+    "title": "Domestic preference for supplies",
+    "summary": "Supply tenders now apply a domestic-origin preference margin.",
+    "kind": "preference_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 46,
+    "effectiveInDays": -40,
+    "source": {
+      "name": "EKAP",
+      "url": "https://ekap.kik.gov.tr"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "manufacturing_supplies"
+    ],
+    "effects": []
+  },
+  {
+    "id": "POL-KZ-0001",
+    "country": "KZ",
+    "title": "Repealed: local content for energy equipment",
+    "summary": "A local content obligation on energy equipment has been repealed.",
+    "kind": "repeal",
+    "status": "repealed",
+    "confidence": "verified",
+    "publishedDaysAgo": 58,
+    "effectiveInDays": -58,
+    "source": {
+      "name": "Goszakup",
+      "url": "https://goszakup.gov.kz"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [
+      "energy_power"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "KZ",
+          "sector": "energy_power"
+        },
+        "path": "eligibility.localContentPct",
+        "op": "set",
+        "value": 40
+      }
+    ]
+  },
+  {
+    "id": "POL-US-0001",
+    "country": "US",
+    "title": "Small business set-aside widened for IT contracts",
+    "summary": "More IT contracts are reserved for small businesses.",
+    "kind": "threshold_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 13,
+    "effectiveInDays": -8,
+    "source": {
+      "name": "SAM.gov",
+      "url": "https://sam.gov"
+    },
+    "affectedClauseIds": [
+      "CL-US-SB-01"
+    ],
+    "affectedSectors": [
+      "it_software"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "US",
+          "sector": "it_software"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "POL-US-0002",
+    "country": "US",
+    "title": "Proposed: tighter past performance rules",
+    "summary": "A proposal would require more recent and more relevant past performance references.",
+    "kind": "new_requirement",
+    "status": "proposed",
+    "confidence": "reported",
+    "publishedDaysAgo": 6,
+    "effectiveInDays": 75,
+    "source": {
+      "name": "Federal contracting news (reported)",
+      "url": "https://sam.gov"
+    },
+    "affectedClauseIds": [
+      "CL-US-PP-01"
+    ],
+    "affectedSectors": [],
+    "effects": []
+  },
+  {
+    "id": "POL-EU-0001",
+    "country": "EU",
+    "title": "Lot-splitting push for public works",
+    "summary": "Buyers are urged to split large works contracts into lots to widen small-firm access.",
+    "kind": "procedure_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 27,
+    "effectiveInDays": -20,
+    "source": {
+      "name": "TED (Tenders Electronic Daily)",
+      "url": "https://ted.europa.eu"
+    },
+    "affectedClauseIds": [
+      "CL-EU-LOTS-01"
+    ],
+    "affectedSectors": [
+      "civil_works"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "DE",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      },
+      {
+        "scope": {
+          "country": "FR",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      },
+      {
+        "scope": {
+          "country": "IT",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      },
+      {
+        "scope": {
+          "country": "ES",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      },
+      {
+        "scope": {
+          "country": "NL",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      },
+      {
+        "scope": {
+          "country": "SE",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      },
+      {
+        "scope": {
+          "country": "PL",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      },
+      {
+        "scope": {
+          "country": "IE",
+          "sector": "civil_works"
+        },
+        "path": "eligibility.msmePreference",
+        "op": "set",
+        "value": true
+      }
+    ]
+  },
+  {
+    "id": "POL-EU-0002",
+    "country": "EU",
+    "title": "Digital self-declaration readiness for IT services",
+    "summary": "Buyers expect bidders to have the standard EU self-declaration ready for IT services tenders.",
+    "kind": "new_requirement",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 7,
+    "effectiveInDays": -2,
+    "source": {
+      "name": "TED (Tenders Electronic Daily)",
+      "url": "https://ted.europa.eu"
+    },
+    "affectedClauseIds": [
+      "CL-EU-ESPD-01"
+    ],
+    "affectedSectors": [
+      "it_software"
+    ],
+    "effects": [
+      {
+        "scope": {
+          "country": "DE",
+          "sector": "it_software",
+          "category": "services"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "add",
+        "value": [
+          "EU_ESPD_READY"
+        ]
+      },
+      {
+        "scope": {
+          "country": "FR",
+          "sector": "it_software",
+          "category": "services"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "add",
+        "value": [
+          "EU_ESPD_READY"
+        ]
+      },
+      {
+        "scope": {
+          "country": "IT",
+          "sector": "it_software",
+          "category": "services"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "add",
+        "value": [
+          "EU_ESPD_READY"
+        ]
+      },
+      {
+        "scope": {
+          "country": "ES",
+          "sector": "it_software",
+          "category": "services"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "add",
+        "value": [
+          "EU_ESPD_READY"
+        ]
+      },
+      {
+        "scope": {
+          "country": "NL",
+          "sector": "it_software",
+          "category": "services"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "add",
+        "value": [
+          "EU_ESPD_READY"
+        ]
+      },
+      {
+        "scope": {
+          "country": "SE",
+          "sector": "it_software",
+          "category": "services"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "add",
+        "value": [
+          "EU_ESPD_READY"
+        ]
+      },
+      {
+        "scope": {
+          "country": "PL",
+          "sector": "it_software",
+          "category": "services"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "add",
+        "value": [
+          "EU_ESPD_READY"
+        ]
+      },
+      {
+        "scope": {
+          "country": "IE",
+          "sector": "it_software",
+          "category": "services"
+        },
+        "path": "eligibility.requiredCertifications",
+        "op": "add",
+        "value": [
+          "EU_ESPD_READY"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "POL-EU-0003",
+    "country": "EU",
+    "title": "Proposed: shorter standstill period",
+    "summary": "A proposal would shorten the waiting period after award announcements.",
+    "kind": "procedure_change",
+    "status": "proposed",
+    "confidence": "reported",
+    "publishedDaysAgo": 15,
+    "effectiveInDays": 180,
+    "source": {
+      "name": "European procurement news (reported)",
+      "url": "https://ted.europa.eu"
+    },
+    "affectedClauseIds": [
+      "CL-EU-STAND-01"
+    ],
+    "affectedSectors": [],
+    "effects": []
+  },
+  {
+    "id": "POL-GB-0001",
+    "country": "GB",
+    "title": "Repealed: legacy notice duties",
+    "summary": "Older notice rules are repealed in favour of the newer transparency regime.",
+    "kind": "repeal",
+    "status": "repealed",
+    "confidence": "verified",
+    "publishedDaysAgo": 70,
+    "effectiveInDays": -70,
+    "source": {
+      "name": "Find a Tender Service",
+      "url": "https://www.find-tender.service.gov.uk"
+    },
+    "affectedClauseIds": [
+      "CL-GB-TRANS-01"
+    ],
+    "affectedSectors": [],
+    "effects": []
+  },
+  {
+    "id": "POL-WB-0001",
+    "country": "WB",
+    "title": "Fraud and corruption provisions updated",
+    "summary": "The bank updates its fraud and corruption provisions, including disclosure of agents and audit access.",
+    "kind": "procedure_change",
+    "status": "active",
+    "confidence": "verified",
+    "publishedDaysAgo": 23,
+    "effectiveInDays": -18,
+    "source": {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org"
+    },
+    "affectedClauseIds": [
+      "CL-MDB-ANTICORR-01",
+      "CL-WB-DEBAR-01"
+    ],
+    "affectedSectors": [],
+    "effects": []
+  },
+  {
+    "id": "POL-IE-0001",
+    "country": "IE",
+    "title": "Repealed: mandatory paper copy of bid documents",
+    "summary": "The requirement to send a paper copy alongside the electronic bid has been repealed. Electronic submission alone is now enough.",
+    "kind": "repeal",
+    "status": "repealed",
+    "confidence": "verified",
+    "publishedDaysAgo": 64,
+    "effectiveInDays": -64,
+    "source": {
+      "name": "eTenders (Ireland)",
+      "url": "https://www.etenders.gov.ie"
+    },
+    "affectedClauseIds": [],
+    "affectedSectors": [],
+    "effects": []
+  }
+]

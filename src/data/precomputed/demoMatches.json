@@ -1,0 +1,104 @@
+{
+  "co-demo": {
+    "closingSoon": [
+      {
+        "tenderId": "TND-IN-0003",
+        "score": 86.3,
+        "verdict": "eligible"
+      },
+      {
+        "tenderId": "TND-IN-0004",
+        "score": 72.9,
+        "verdict": "eligible"
+      },
+      {
+        "tenderId": "TND-DE-0001",
+        "score": 64.4,
+        "verdict": "gap"
+      },
+      {
+        "tenderId": "TND-GB-9961",
+        "score": 60.6,
+        "verdict": "not_eligible"
+      },
+      {
+        "tenderId": "TND-SA-0760",
+        "score": 57.7,
+        "verdict": "eligible"
+      },
+      {
+        "tenderId": "TND-JP-2040",
+        "score": 56.3,
+        "verdict": "eligible"
+      }
+    ]
+  },
+  "co-msme": {
+    "closingSoon": [
+      {
+        "tenderId": "TND-JP-2040",
+        "score": 64.1,
+        "verdict": "not_eligible"
+      },
+      {
+        "tenderId": "TND-DE-0001",
+        "score": 62.8,
+        "verdict": "not_eligible"
+      },
+      {
+        "tenderId": "TND-CA-6934",
+        "score": 58.7,
+        "verdict": "not_eligible"
+      },
+      {
+        "tenderId": "TND-IN-9422",
+        "score": 52.6,
+        "verdict": "gap"
+      },
+      {
+        "tenderId": "TND-IN-0010",
+        "score": 51.7,
+        "verdict": "not_eligible"
+      },
+      {
+        "tenderId": "TND-SA-0760",
+        "score": 50.7,
+        "verdict": "not_eligible"
+      }
+    ]
+  },
+  "co-global": {
+    "closingSoon": [
+      {
+        "tenderId": "TND-IN-0003",
+        "score": 73.7,
+        "verdict": "eligible"
+      },
+      {
+        "tenderId": "TND-IN-9422",
+        "score": 70.4,
+        "verdict": "gap"
+      },
+      {
+        "tenderId": "TND-BD-0001",
+        "score": 67.1,
+        "verdict": "gap"
+      },
+      {
+        "tenderId": "TND-IN-0009",
+        "score": 66.4,
+        "verdict": "gap"
+      },
+      {
+        "tenderId": "TND-DE-0001",
+        "score": 66.3,
+        "verdict": "gap"
+      },
+      {
+        "tenderId": "TND-IN-0010",
+        "score": 63.8,
+        "verdict": "not_eligible"
+      }
+    ]
+  }
+}

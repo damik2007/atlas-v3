@@ -1,0 +1,3210 @@
+[
+  {
+    "id": "CL-IN-GFR-01",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Larger purchases go through open competitive bidding",
+    "plain": "Indian government buyers must usually advertise bigger purchases openly so every eligible firm can bid. Hidden or one-to-one dealing is allowed only in listed special cases.",
+    "technical": "Above the departmental value limit, procurement is generally by advertised open tender with a published bid period and stated evaluation criteria. Limited or single-source routes need recorded justification.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "buyerType",
+          "operator": "equal",
+          "value": "government"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 30000
+        },
+        {
+          "fact": "method",
+          "operator": "in",
+          "value": [
+            "open_tender",
+            "two_stage",
+            "qcbs",
+            "lcs"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "Read every eligibility line before you spend time on the rest",
+      "Download the tender file and any later corrigenda",
+      "Note the submission and opening dates and times"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-GFR-01-S1",
+        "title": "Read tender and list its criteria",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-GFR-01-S2",
+        "title": "Build a compliance checklist",
+        "lane": "docs",
+        "durationDays": 2,
+        "dependsOn": [
+          "CL-IN-GFR-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-GFR-02",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Bid security (EMD) must accompany the bid",
+    "plain": "Most Indian buyers ask for a refundable deposit called bid security or EMD. It is returned to losing bidders, and a winner who backs out can lose it.",
+    "technical": "Bid security, usually a small percentage of estimated value, is submitted as a bank instrument or electronic payment before bid opening. It is released to unsuccessful bidders and forfeited if a winning bidder withdraws or fails to sign.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "emdUSD",
+          "operator": "greaterThan",
+          "value": 0
+        }
+      ]
+    },
+    "actionItems": [
+      "Check the exact EMD amount and accepted forms",
+      "Ask your bank for the instrument early",
+      "Check if your firm qualifies for an exemption"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-GFR-02-S1",
+        "title": "Confirm EMD amount and form",
+        "lane": "finance",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-GFR-02-S2",
+        "title": "Arrange bank guarantee or payment",
+        "lane": "finance",
+        "durationDays": 4,
+        "dependsOn": [
+          "CL-IN-GFR-02-S1"
+        ]
+      },
+      {
+        "id": "CL-IN-GFR-02-S3",
+        "title": "Attach proof to the bid file",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-IN-GFR-02-S2"
+        ]
+      }
+    ],
+    "version": "v2",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "supersedes": "CL-IN-GFR-02-V1",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-GFR-02-V1",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Bid security (EMD) must accompany the bid",
+    "plain": "Indian buyers asked for a refundable deposit (EMD) with each bid, usually as a demand draft, and did not widely accept other forms.",
+    "technical": "Earlier practice favoured bank instruments such as demand drafts for bid security, with limited acceptance of electronic payment and fewer exemptions.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "emdUSD",
+          "operator": "greaterThan",
+          "value": 0
+        }
+      ]
+    },
+    "actionItems": [
+      "Check the exact EMD amount and accepted forms",
+      "Ask your bank for the instrument early",
+      "Check if your firm qualifies for an exemption"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-GFR-02-V1-S1",
+        "title": "Confirm EMD amount and form",
+        "lane": "finance",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-GFR-02-V1-S2",
+        "title": "Arrange bank guarantee or payment",
+        "lane": "finance",
+        "durationDays": 4,
+        "dependsOn": [
+          "CL-IN-GFR-02-V1-S1"
+        ]
+      },
+      {
+        "id": "CL-IN-GFR-02-V1-S3",
+        "title": "Attach proof to the bid file",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-IN-GFR-02-V1-S2"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 900,
+    "lastReviewedDaysAgo": 500,
+    "status": "superseded",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-GFR-03",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Performance security after the award",
+    "plain": "After winning, you give the buyer a security deposit for good performance. It is released once the contract is completed properly.",
+    "technical": "The successful bidder furnishes performance security, typically a percentage of contract value, within a stated period after award and before signing. It remains valid through the contract and defects period.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 50000
+        }
+      ]
+    },
+    "actionItems": [
+      "Note the percentage and validity period",
+      "Line up bank guarantee limits before you bid",
+      "Plan the submission window right after award"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-GFR-03-S1",
+        "title": "Check security terms in the contract draft",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-GFR-03-S2",
+        "title": "Arrange bank guarantee limit",
+        "lane": "finance",
+        "durationDays": 5,
+        "dependsOn": [
+          "CL-IN-GFR-03-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-MSME-01",
+    "jurisdiction": "IN",
+    "framework": "Public Procurement Policy for Micro and Small Enterprises (India)",
+    "title": "Small and micro firms get purchase preference",
+    "plain": "Government buyers set aside a share of their yearly buying for micro and small firms, and may waive deposits for them. Registered small firms should say so in the bid.",
+    "technical": "Buyers target a minimum share of annual procurement from micro and small enterprises, may relax fee and security requirements for registered firms, and may allow matching of the lowest price by eligible firms.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "msmePreference",
+          "operator": "equal",
+          "value": true
+        }
+      ]
+    },
+    "actionItems": [
+      "Attach your Udyam registration if you qualify",
+      "Ask whether fees and deposits can be waived",
+      "Check price-matching rules in the tender"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-MSME-01-S1",
+        "title": "Collect MSME registration papers",
+        "lane": "docs",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-MSME-01-S2",
+        "title": "Claim preference in the bid form",
+        "lane": "submit",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-IN-MSME-01-S1"
+        ]
+      }
+    ],
+    "version": "v2",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "supersedes": "CL-IN-MSME-01-V1",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-MSME-01-V1",
+    "jurisdiction": "IN",
+    "framework": "Public Procurement Policy for Micro and Small Enterprises (India)",
+    "title": "Small and micro firms get purchase preference",
+    "plain": "Government buyers aimed to buy a fixed share from small firms, mainly by allowing them to match the lowest price in some tenders.",
+    "technical": "Earlier practice relied mostly on price-matching by small enterprises and a lower target share, with fewer fee and security relaxations.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "msmePreference",
+          "operator": "equal",
+          "value": true
+        }
+      ]
+    },
+    "actionItems": [
+      "Attach your Udyam registration if you qualify",
+      "Ask whether fees and deposits can be waived",
+      "Check price-matching rules in the tender"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-MSME-01-V1-S1",
+        "title": "Collect MSME registration papers",
+        "lane": "docs",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-MSME-01-V1-S2",
+        "title": "Claim preference in the bid form",
+        "lane": "submit",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-IN-MSME-01-V1-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 1100,
+    "lastReviewedDaysAgo": 500,
+    "status": "superseded",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-MSME-02",
+    "jurisdiction": "IN",
+    "framework": "Public Procurement Policy for Micro and Small Enterprises (India)",
+    "title": "Experience and turnover rules relaxed for small firms",
+    "plain": "For some tenders, small and startup firms do not need the usual years of experience or turnover. You must still show you can do the job.",
+    "technical": "Eligible micro, small and startup firms may be exempted from prior experience and prior turnover criteria in specified goods and services tenders, subject to meeting quality and technical specifications.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "msmePreference",
+          "operator": "equal",
+          "value": true
+        },
+        {
+          "fact": "category",
+          "operator": "in",
+          "value": [
+            "goods",
+            "services"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "Check the tender for the relaxation clause",
+      "Attach recognition certificates",
+      "Prepare proof of technical capability instead"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-MSME-02-S1",
+        "title": "Find the relaxation clause",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-MSME-02-S2",
+        "title": "Prepare substitute capability proof",
+        "lane": "docs",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-IN-MSME-02-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-MII-01",
+    "jurisdiction": "IN",
+    "framework": "Public Procurement (Preference to Make in India) Order",
+    "title": "Preference for locally made goods and services",
+    "plain": "Indian buyers favour suppliers whose products have a high share of Indian value. You may have to declare your local content and prove it.",
+    "technical": "Suppliers are classed by local content, and higher classes receive purchase preference or exclusive eligibility in some tenders. A self-certificate is generally required, with audited proof above a value limit.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "localContentPct",
+          "operator": "greaterThanInclusive",
+          "value": 10
+        }
+      ]
+    },
+    "actionItems": [
+      "Calculate your local content percentage",
+      "Prepare the supplier declaration",
+      "Keep cost records ready for audit"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-MII-01-S1",
+        "title": "Work out local content share",
+        "lane": "finance",
+        "durationDays": 3,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-MII-01-S2",
+        "title": "Sign and attach declaration",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-IN-MII-01-S1"
+        ]
+      }
+    ],
+    "version": "v2",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "supersedes": "CL-IN-MII-01-V1",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-MII-01-V1",
+    "jurisdiction": "IN",
+    "framework": "Public Procurement (Preference to Make in India) Order",
+    "title": "Preference for locally made goods and services",
+    "plain": "Buyers gave some preference to products made in India and asked suppliers to state local content in a simple declaration.",
+    "technical": "Earlier rules used fewer supplier classes, lower local-content levels and lighter certification requirements.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "localContentPct",
+          "operator": "greaterThanInclusive",
+          "value": 10
+        }
+      ]
+    },
+    "actionItems": [
+      "Calculate your local content percentage",
+      "Prepare the supplier declaration",
+      "Keep cost records ready for audit"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-MII-01-V1-S1",
+        "title": "Work out local content share",
+        "lane": "finance",
+        "durationDays": 3,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-MII-01-V1-S2",
+        "title": "Sign and attach declaration",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-IN-MII-01-V1-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 1200,
+    "lastReviewedDaysAgo": 500,
+    "status": "superseded",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-GEM-01",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Common goods are bought on the e-marketplace",
+    "plain": "For ordinary goods and services, buyers are expected to use the government e-marketplace. If you are not registered there, you may never see the order.",
+    "technical": "Available goods and services up to a value limit are procured through the government e-marketplace, with procurement outside it requiring recorded justification.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "category",
+          "operator": "in",
+          "value": [
+            "goods",
+            "services"
+          ]
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "lessThanInclusive",
+          "value": 1500000
+        }
+      ]
+    },
+    "actionItems": [
+      "Register as a seller on the marketplace",
+      "List your catalogue with clear specifications",
+      "Keep prices and documents current"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-GEM-01-S1",
+        "title": "Register and complete seller profile",
+        "lane": "docs",
+        "durationDays": 5,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-GEM-01-S2",
+        "title": "Upload catalogue",
+        "lane": "tech",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-IN-GEM-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-QCBS-01",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Consultants chosen on quality and cost together",
+    "plain": "For advisory work, buyers score your technical quality first, then add price. The cheapest bid does not automatically win.",
+    "technical": "Consultancy selection typically scores technical proposals against a threshold, opens financial proposals of qualified firms and combines scores using stated weights, with the highest combined score recommended.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        }
+      ],
+      "any": [
+        {
+          "fact": "method",
+          "operator": "in",
+          "value": [
+            "qcbs",
+            "rfp"
+          ]
+        },
+        {
+          "fact": "category",
+          "operator": "equal",
+          "value": "consultancy"
+        }
+      ]
+    },
+    "actionItems": [
+      "Find the technical pass mark and weights",
+      "Invest effort in the technical proposal and team CVs",
+      "Price after you know the weights"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-QCBS-01-S1",
+        "title": "Study the scoring scheme",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-QCBS-01-S2",
+        "title": "Write technical proposal",
+        "lane": "docs",
+        "durationDays": 8,
+        "dependsOn": [
+          "CL-IN-QCBS-01-S1"
+        ]
+      },
+      {
+        "id": "CL-IN-QCBS-01-S3",
+        "title": "Prepare financial proposal",
+        "lane": "finance",
+        "durationDays": 2,
+        "dependsOn": [
+          "CL-IN-QCBS-01-S1"
+        ]
+      }
+    ],
+    "version": "v2",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "supersedes": "CL-IN-QCBS-01-V1",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-QCBS-01-V1",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Consultants chosen on quality and cost together",
+    "plain": "For advisory work, buyers often picked the lowest price among firms that passed a quality check.",
+    "technical": "Earlier practice commonly used least-cost selection among technically qualified consultants for many assignments.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        }
+      ],
+      "any": [
+        {
+          "fact": "method",
+          "operator": "in",
+          "value": [
+            "qcbs",
+            "rfp"
+          ]
+        },
+        {
+          "fact": "category",
+          "operator": "equal",
+          "value": "consultancy"
+        }
+      ]
+    },
+    "actionItems": [
+      "Find the technical pass mark and weights",
+      "Invest effort in the technical proposal and team CVs",
+      "Price after you know the weights"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-QCBS-01-V1-S1",
+        "title": "Study the scoring scheme",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-QCBS-01-V1-S2",
+        "title": "Write technical proposal",
+        "lane": "docs",
+        "durationDays": 8,
+        "dependsOn": [
+          "CL-IN-QCBS-01-V1-S1"
+        ]
+      },
+      {
+        "id": "CL-IN-QCBS-01-V1-S3",
+        "title": "Prepare financial proposal",
+        "lane": "finance",
+        "durationDays": 2,
+        "dependsOn": [
+          "CL-IN-QCBS-01-V1-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 1000,
+    "lastReviewedDaysAgo": 500,
+    "status": "superseded",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-TWOENV-01",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Two envelopes: technical first, price later",
+    "plain": "You often send technical papers and price separately. Price is opened only if your technical papers pass.",
+    "technical": "Two-envelope evaluation separates technical and financial bids; technical bids are evaluated first and financial bids are opened only for responsive bidders on a notified date.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "method",
+          "operator": "in",
+          "value": [
+            "two_stage",
+            "qcbs",
+            "lcs"
+          ]
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 100000
+        }
+      ]
+    },
+    "actionItems": [
+      "Never put prices in the technical envelope",
+      "Follow the exact file names and formats",
+      "Check the date the price envelope opens"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-TWOENV-01-S1",
+        "title": "Prepare technical envelope",
+        "lane": "docs",
+        "durationDays": 4,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-TWOENV-01-S2",
+        "title": "Prepare price envelope",
+        "lane": "finance",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-TWOENV-01-S3",
+        "title": "Upload and verify both",
+        "lane": "submit",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-IN-TWOENV-01-S1",
+          "CL-IN-TWOENV-01-S2"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-LD-01",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Late delivery penalties are capped",
+    "plain": "If you deliver late, the buyer can deduct a small percentage per week, up to a cap. Read the exact rate before bidding.",
+    "technical": "Liquidated damages for delay are specified as a percentage per week or part of a week of the delayed portion, subject to a maximum percentage of contract value.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "contractMonths",
+          "operator": "greaterThanInclusive",
+          "value": 6
+        }
+      ]
+    },
+    "actionItems": [
+      "Note the penalty rate and cap",
+      "Build buffer time into your schedule",
+      "Record any buyer-caused delays in writing"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-LD-01-S1",
+        "title": "Check penalty terms",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-LD-01-S2",
+        "title": "Build delivery plan with buffer",
+        "lane": "tech",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-IN-LD-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-JV-01",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Joint bids need a signed agreement",
+    "plain": "Two firms can bid together if the tender allows it. You need a signed agreement that names a lead firm and shares responsibility.",
+    "technical": "Where consortia are permitted, members submit a joint bidding agreement naming a lead member, defining roles and generally accepting joint and several liability toward the buyer.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "jvAllowed",
+          "operator": "equal",
+          "value": true
+        }
+      ]
+    },
+    "actionItems": [
+      "Pick a lead member",
+      "Sign the joint bidding agreement before submission",
+      "Combine turnover and experience as the tender allows"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-JV-01-S1",
+        "title": "Agree roles with partner",
+        "lane": "legal",
+        "durationDays": 5,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-JV-01-S2",
+        "title": "Sign and notarise agreement",
+        "lane": "docs",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-IN-JV-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-ETEND-01",
+    "jurisdiction": "IN",
+    "framework": "General Financial Rules (India)",
+    "title": "Bids are submitted electronically",
+    "plain": "Government tenders in India are submitted online. You need a valid digital signature and a registered account on the buyer portal.",
+    "technical": "Procurement above a low value limit is conducted on electronic portals, with bids signed by valid digital signature certificates and submitted before the system closes at the stated time.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "buyerType",
+          "operator": "equal",
+          "value": "government"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 15000
+        }
+      ]
+    },
+    "actionItems": [
+      "Renew your digital signature if it is close to expiry",
+      "Register on the portal days before the deadline",
+      "Upload early; portals slow down near the deadline"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-ETEND-01-S1",
+        "title": "Get or renew digital signature",
+        "lane": "tech",
+        "durationDays": 5,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-ETEND-01-S2",
+        "title": "Register on portal",
+        "lane": "tech",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-ETEND-01-S3",
+        "title": "Upload and submit",
+        "lane": "submit",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-IN-ETEND-01-S1",
+          "CL-IN-ETEND-01-S2"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GL-SINGLE-01",
+    "jurisdiction": "GLOBAL",
+    "framework": "Common tender practice (general)",
+    "title": "Direct or invited buying needs a recorded reason",
+    "plain": "Buying from one supplier, or only from an invited short list, is allowed for stated reasons such as one-of-a-kind equipment or an emergency. Expect to justify your offer.",
+    "technical": "Single-source and limited procurement routes require documented justification such as proprietary items, standardisation or urgency, with approval by a competent authority and price checks against earlier sales.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "method",
+          "operator": "in",
+          "value": [
+            "single_source",
+            "limited_tender"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "Prepare a clear technical and price justification",
+      "Show your product is unique or the reason for urgency",
+      "Offer prices consistent with earlier sales"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GL-SINGLE-01-S1",
+        "title": "Write justification note",
+        "lane": "docs",
+        "durationDays": 3,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-GL-SINGLE-01-S2",
+        "title": "Prepare price comparison",
+        "lane": "finance",
+        "durationDays": 2,
+        "dependsOn": []
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-IN-WORKS-01",
+    "jurisdiction": "IN",
+    "framework": "Works contracting practice (India)",
+    "title": "Long works contracts allow price adjustment",
+    "plain": "On works that last a year or more, the contract may adjust the price when material or labour costs move, using a published formula.",
+    "technical": "Works contracts of longer duration commonly include a price-variation clause tied to published indices, with a base date and a limit on adjustment.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "IN"
+        },
+        {
+          "fact": "category",
+          "operator": "equal",
+          "value": "works"
+        },
+        {
+          "fact": "contractMonths",
+          "operator": "greaterThanInclusive",
+          "value": 12
+        }
+      ]
+    },
+    "actionItems": [
+      "Read the base date and formula",
+      "Quote based on prices at the base date",
+      "Track indices through the project"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-IN-WORKS-01-S1",
+        "title": "Review price-variation formula",
+        "lane": "finance",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-IN-WORKS-01-S2",
+        "title": "Price the bid at base date",
+        "lane": "finance",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-IN-WORKS-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-OPEN-01",
+    "jurisdiction": "EU",
+    "framework": "EU Directive 2014/24/EU (public procurement)",
+    "title": "Minimum time to prepare a bid",
+    "plain": "In EU open procedures the buyer must give you a minimum time to prepare a bid. Electronic submission can shorten it. Always check the date and time zone in the notice.",
+    "technical": "Open procedures set a minimum period from notice publication to bid deadline, with reductions available for electronic submission and urgency, and extensions where documents are changed materially.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "PL",
+            "IE"
+          ]
+        },
+        {
+          "fact": "method",
+          "operator": "equal",
+          "value": "open_tender"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 150000
+        }
+      ]
+    },
+    "actionItems": [
+      "Count back from the deadline to plan your work",
+      "Check the time zone of the deadline",
+      "Raise questions early so changes extend your time"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-OPEN-01-S1",
+        "title": "Plan work backwards from deadline",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-OPEN-01-S2",
+        "title": "Submit clarification questions",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": [
+          "CL-EU-OPEN-01-S1"
+        ]
+      }
+    ],
+    "version": "v2",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "supersedes": "CL-EU-OPEN-01-V1",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-OPEN-01-V1",
+    "jurisdiction": "EU",
+    "framework": "EU Directive 2014/24/EU (public procurement)",
+    "title": "Minimum time to prepare a bid",
+    "plain": "EU open procedures gave a longer fixed preparation period, with fewer ways to shorten it.",
+    "technical": "Earlier rules set a longer minimum period with narrower reductions for electronic means.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "PL",
+            "IE"
+          ]
+        },
+        {
+          "fact": "method",
+          "operator": "equal",
+          "value": "open_tender"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 150000
+        }
+      ]
+    },
+    "actionItems": [
+      "Count back from the deadline to plan your work",
+      "Check the time zone of the deadline",
+      "Raise questions early so changes extend your time"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-OPEN-01-V1-S1",
+        "title": "Plan work backwards from deadline",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-OPEN-01-V1-S2",
+        "title": "Submit clarification questions",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": [
+          "CL-EU-OPEN-01-V1-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 1500,
+    "lastReviewedDaysAgo": 500,
+    "status": "superseded",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-ESPD-01",
+    "jurisdiction": "EU",
+    "framework": "EU Directive 2014/24/EU (public procurement)",
+    "title": "Self-declaration form (ESPD) replaces paper proofs at first",
+    "plain": "At the start you fill in one standard form saying you meet the conditions. Only the winner usually has to produce the full proof documents later.",
+    "technical": "Bidders submit the European Single Procurement Document as preliminary evidence of exclusion grounds and selection criteria; supporting certificates are requested from the leading bidder before award.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "PL",
+            "IE"
+          ]
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 150000
+        }
+      ]
+    },
+    "actionItems": [
+      "Complete the ESPD accurately; false statements can exclude you",
+      "Keep supporting certificates ready",
+      "Fill one form for each consortium member"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-ESPD-01-S1",
+        "title": "Complete ESPD",
+        "lane": "docs",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-ESPD-01-S2",
+        "title": "Collect supporting certificates",
+        "lane": "docs",
+        "durationDays": 4,
+        "dependsOn": []
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-EXCL-01",
+    "jurisdiction": "EU",
+    "framework": "EU Directive 2014/24/EU (public procurement)",
+    "title": "Exclusion grounds: who cannot bid",
+    "plain": "Firms can be barred for serious wrongdoing such as corruption, unpaid taxes or professional misconduct. You must declare any such history.",
+    "technical": "Buyers must exclude operators with certain convictions and may exclude for unpaid taxes, insolvency or grave professional misconduct, subject to self-cleaning measures the operator can demonstrate.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "PL",
+            "IE"
+          ]
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 150000
+        }
+      ]
+    },
+    "actionItems": [
+      "Check your firm and directors against the listed grounds",
+      "Prepare evidence of tax and social payments",
+      "Describe any corrective measures taken"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-EXCL-01-S1",
+        "title": "Run internal exclusion check",
+        "lane": "legal",
+        "durationDays": 3,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-EXCL-01-S2",
+        "title": "Gather tax and social certificates",
+        "lane": "docs",
+        "durationDays": 4,
+        "dependsOn": [
+          "CL-EU-EXCL-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-STAND-01",
+    "jurisdiction": "EU",
+    "framework": "EU Directive 2014/24/EU (public procurement)",
+    "title": "Waiting period before the contract is signed",
+    "plain": "After the buyer announces the winner, there is a short waiting period before signing. Losing bidders can challenge the decision during that time.",
+    "technical": "A standstill period follows notification of award decisions to bidders, during which the contract may not be concluded, allowing effective review of the decision.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "PL",
+            "IE"
+          ]
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 150000
+        }
+      ]
+    },
+    "actionItems": [
+      "Ask for the scoring and reasons if you lose",
+      "Note the date the waiting period ends",
+      "Take legal advice quickly if you want to challenge"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-STAND-01-S1",
+        "title": "Note award notification date",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-STAND-01-S2",
+        "title": "Request debrief",
+        "lane": "legal",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-EU-STAND-01-S1"
+        ]
+      }
+    ],
+    "version": "v2",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "supersedes": "CL-EU-STAND-01-V1",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-STAND-01-V1",
+    "jurisdiction": "EU",
+    "framework": "EU Directive 2014/24/EU (public procurement)",
+    "title": "Waiting period before the contract is signed",
+    "plain": "After the winner was announced, signing waited a short period during which others could object, with fewer notice duties.",
+    "technical": "Earlier arrangements provided a shorter and less clearly defined pause with lighter duties to explain the decision.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "PL",
+            "IE"
+          ]
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 150000
+        }
+      ]
+    },
+    "actionItems": [
+      "Ask for the scoring and reasons if you lose",
+      "Note the date the waiting period ends",
+      "Take legal advice quickly if you want to challenge"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-STAND-01-V1-S1",
+        "title": "Note award notification date",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-STAND-01-V1-S2",
+        "title": "Request debrief",
+        "lane": "legal",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-EU-STAND-01-V1-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 1500,
+    "lastReviewedDaysAgo": 500,
+    "status": "superseded",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-LOTS-01",
+    "jurisdiction": "EU",
+    "framework": "EU Directive 2014/24/EU (public procurement)",
+    "title": "Big contracts are split into lots for smaller firms",
+    "plain": "Buyers are encouraged to split large contracts into lots so smaller firms can bid. If they do not, they must explain why.",
+    "technical": "Contracting authorities are encouraged to divide contracts into lots and, if they do not, to state the main reasons; limits on the number of lots per bidder may apply.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "PL",
+            "IE"
+          ]
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 500000
+        }
+      ]
+    },
+    "actionItems": [
+      "Check how many lots you may win",
+      "Bid for lots that match your size",
+      "Prepare separate pricing for each lot"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-LOTS-01-S1",
+        "title": "Choose target lots",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-LOTS-01-S2",
+        "title": "Prepare lot-wise pricing",
+        "lane": "finance",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-EU-LOTS-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-ALT-01",
+    "jurisdiction": "EU",
+    "framework": "EU Directive 2014/24/EU (public procurement)",
+    "title": "Very low prices must be explained",
+    "plain": "If your price looks unusually low, the buyer will ask you to explain it. Without a good explanation your bid can be rejected.",
+    "technical": "Where tenders appear abnormally low, the buyer requests written explanations on economic aspects, technical solutions or labour-law compliance, and rejects the bid if the explanation is unsatisfactory.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "PL",
+            "IE"
+          ]
+        },
+        {
+          "fact": "method",
+          "operator": "equal",
+          "value": "open_tender"
+        },
+        {
+          "fact": "category",
+          "operator": "in",
+          "value": [
+            "works",
+            "goods"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "Keep a clear cost breakdown for every price line",
+      "Check labour and tax obligations are covered",
+      "Prepare a short written justification in advance"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-ALT-01-S1",
+        "title": "Prepare cost breakdown",
+        "lane": "finance",
+        "durationDays": 3,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-ALT-01-S2",
+        "title": "Write price justification note",
+        "lane": "docs",
+        "durationDays": 2,
+        "dependsOn": [
+          "CL-EU-ALT-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-MEAT-01",
+    "jurisdiction": "EU",
+    "framework": "EU Directive 2014/24/EU (public procurement)",
+    "title": "Winner is the best price-quality mix",
+    "plain": "EU buyers pick the most economically advantageous bid. This can include quality, delivery speed and environmental impact, not just price.",
+    "technical": "Award is based on the most economically advantageous tender, assessed on price or cost together with quality, environmental or social criteria stated in advance with relative weightings.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "PL",
+            "IE"
+          ]
+        },
+        {
+          "fact": "method",
+          "operator": "in",
+          "value": [
+            "qcbs",
+            "rfp",
+            "two_stage"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "List the award criteria and weights",
+      "Spend effort where weights are highest",
+      "Support quality claims with evidence"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-MEAT-01-S1",
+        "title": "Map criteria to your evidence",
+        "lane": "docs",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-MEAT-01-S2",
+        "title": "Draft quality submission",
+        "lane": "docs",
+        "durationDays": 6,
+        "dependsOn": [
+          "CL-EU-MEAT-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-FUNDS-01",
+    "jurisdiction": "EU",
+    "framework": "EU funding programme rules (general)",
+    "title": "EU-funded contracts carry extra conditions",
+    "plain": "If the project is paid for with EU funds, extra rules apply, such as publicity, record-keeping and audits by funding bodies.",
+    "technical": "Contracts co-financed from EU funds typically require visibility measures, retention of records for audit and access for control bodies, in addition to ordinary procurement rules.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "fundingSource",
+          "operator": "equal",
+          "value": "eu_funds"
+        }
+      ]
+    },
+    "actionItems": [
+      "Plan for audit access and record retention",
+      "Add funding acknowledgement to public materials",
+      "Keep separate cost records for the project"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-FUNDS-01-S1",
+        "title": "Review funding conditions",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-FUNDS-01-S2",
+        "title": "Set up project records",
+        "lane": "finance",
+        "durationDays": 2,
+        "dependsOn": [
+          "CL-EU-FUNDS-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-EU-GDPR-01",
+    "jurisdiction": "EU",
+    "framework": "EU General Data Protection Regulation (general principles)",
+    "title": "Handling personal data in IT and telecom work",
+    "plain": "If you handle personal data for an EU buyer, you must follow data-protection rules and sign a data processing agreement.",
+    "technical": "Processors acting for a controller operate under a written agreement setting scope, security measures and sub-processor conditions, and must support data-subject rights and breach notification.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "DE",
+            "FR",
+            "IT",
+            "ES",
+            "NL",
+            "SE",
+            "PL",
+            "IE"
+          ]
+        },
+        {
+          "fact": "sector",
+          "operator": "in",
+          "value": [
+            "it_software",
+            "telecom",
+            "healthcare"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "Prepare a data processing agreement",
+      "Describe security measures in your bid",
+      "Check where data will be stored and who can access it"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-EU-GDPR-01-S1",
+        "title": "Review data-protection duties",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-EU-GDPR-01-S2",
+        "title": "Draft processing agreement",
+        "lane": "docs",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-EU-GDPR-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GB-TRANS-01",
+    "jurisdiction": "GB",
+    "framework": "UK public procurement framework (general)",
+    "title": "Public notices and award information are published",
+    "plain": "UK public buyers publish notices for tenders and for the contracts they award. Bidders can use these to study competitors and prices.",
+    "technical": "Contracting authorities publish tender and award notices on a central service, including award values and winning suppliers, supporting transparency and challenge.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "GB"
+        },
+        {
+          "fact": "buyerType",
+          "operator": "equal",
+          "value": "government"
+        }
+      ]
+    },
+    "actionItems": [
+      "Register for tender alerts",
+      "Read award notices for similar past contracts",
+      "Use them to benchmark prices"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GB-TRANS-01-S1",
+        "title": "Set up alerts and review awards",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": []
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-US-SAM-01",
+    "jurisdiction": "US",
+    "framework": "Federal Acquisition Regulation (US)",
+    "title": "Register in SAM before bidding",
+    "plain": "To win a US federal contract you must be registered in the government's SAM system. Registration is free but can take weeks.",
+    "technical": "Prospective offerors register in the System for Award Management and keep the registration active, with representations and certifications updated annually.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "US"
+        },
+        {
+          "fact": "buyerType",
+          "operator": "equal",
+          "value": "government"
+        }
+      ]
+    },
+    "actionItems": [
+      "Start registration at least a month before the deadline",
+      "Keep your registration active",
+      "Review your representations and certifications"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-US-SAM-01-S1",
+        "title": "Start SAM registration",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-US-SAM-01-S2",
+        "title": "Wait for registration approval",
+        "lane": "docs",
+        "durationDays": 21,
+        "dependsOn": [
+          "CL-US-SAM-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-US-SB-01",
+    "jurisdiction": "US",
+    "framework": "Federal Acquisition Regulation (US)",
+    "title": "Contracts reserved for small businesses",
+    "plain": "Some US contracts are reserved only for small businesses. Whether you count as small depends on your industry code and size.",
+    "technical": "Acquisitions may be set aside for small businesses or specific subcategories; size is determined against the industry size standard associated with the solicitation.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "US"
+        },
+        {
+          "fact": "msmePreference",
+          "operator": "equal",
+          "value": true
+        }
+      ]
+    },
+    "actionItems": [
+      "Check the industry code and size limit",
+      "Confirm your status is current",
+      "Keep proof of annual receipts or employee count"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-US-SB-01-S1",
+        "title": "Confirm size status",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-US-SB-01-S2",
+        "title": "Update representations",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-US-SB-01-S1"
+        ]
+      }
+    ],
+    "version": "v2",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "supersedes": "CL-US-SB-01-V1",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-US-SB-01-V1",
+    "jurisdiction": "US",
+    "framework": "Federal Acquisition Regulation (US)",
+    "title": "Contracts reserved for small businesses",
+    "plain": "Some US contracts were reserved for small businesses, judged against a size limit tied to your industry.",
+    "technical": "Earlier set-aside practice used lower value limits for reserving contracts and fewer socio-economic subcategories.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "US"
+        },
+        {
+          "fact": "msmePreference",
+          "operator": "equal",
+          "value": true
+        }
+      ]
+    },
+    "actionItems": [
+      "Check the industry code and size limit",
+      "Confirm your status is current",
+      "Keep proof of annual receipts or employee count"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-US-SB-01-V1-S1",
+        "title": "Confirm size status",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-US-SB-01-V1-S2",
+        "title": "Update representations",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-US-SB-01-V1-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 1300,
+    "lastReviewedDaysAgo": 500,
+    "status": "superseded",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-US-BAA-01",
+    "jurisdiction": "US",
+    "framework": "Buy American requirements (US)",
+    "title": "Buy American preference for goods and works",
+    "plain": "US buyers must favour American-made goods and materials. Foreign products may need a waiver or price comparison.",
+    "technical": "Domestic end products and construction materials are preferred; offers of foreign products may be evaluated with a price differential or require an applicable exception.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "US"
+        },
+        {
+          "fact": "category",
+          "operator": "in",
+          "value": [
+            "goods",
+            "works"
+          ]
+        },
+        {
+          "fact": "fundingSource",
+          "operator": "equal",
+          "value": "national"
+        }
+      ]
+    },
+    "actionItems": [
+      "Find where each product is made",
+      "State country of origin on the bid form",
+      "Ask whether a trade-agreement exception applies"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-US-BAA-01-S1",
+        "title": "Map product origin",
+        "lane": "docs",
+        "durationDays": 3,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-US-BAA-01-S2",
+        "title": "Complete origin certification",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-US-BAA-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-US-PP-01",
+    "jurisdiction": "US",
+    "framework": "Federal Acquisition Regulation (US)",
+    "title": "Past performance counts in evaluation",
+    "plain": "US buyers score how well you did on earlier, similar jobs. Contact details for your past customers are often required.",
+    "technical": "Past performance on relevant contracts is evaluated for recency, relevance and quality, using references and performance databases.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "US"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 250000
+        }
+      ]
+    },
+    "actionItems": [
+      "Pick 3 recent, relevant projects",
+      "Tell references to expect a call",
+      "Describe results with figures"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-US-PP-01-S1",
+        "title": "Select past projects",
+        "lane": "docs",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-US-PP-01-S2",
+        "title": "Brief references",
+        "lane": "docs",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-US-PP-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-US-PROT-01",
+    "jurisdiction": "US",
+    "framework": "Federal Acquisition Regulation (US)",
+    "title": "Short window to protest an award",
+    "plain": "If you think a US award was unfair, you can file a protest, but the window is short. Ask for a debrief straight away.",
+    "technical": "Interested parties may protest solicitation terms or awards within strict time limits after the basis is known; a debriefing request can affect the timing.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "US"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 500000
+        }
+      ]
+    },
+    "actionItems": [
+      "Note deadlines the day you hear the result",
+      "Request a debriefing in writing",
+      "Speak to a procurement lawyer quickly if needed"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-US-PROT-01-S1",
+        "title": "Request debriefing",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-US-FOREIGN-01",
+    "jurisdiction": "US",
+    "framework": "Federal Acquisition Regulation (US)",
+    "title": "Foreign firms usually need a US presence",
+    "plain": "Some US tenders require a registered US business. Foreign companies may need a local entity or a US partner.",
+    "technical": "Solicitations may require offerors to be registered in the United States, to hold facility or personnel clearances, or to partner with a US-registered prime.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "US"
+        },
+        {
+          "fact": "requiresLocalEntity",
+          "operator": "equal",
+          "value": true
+        }
+      ]
+    },
+    "actionItems": [
+      "Check whether a US entity is mandatory",
+      "Look for a US prime partner",
+      "Estimate time to register a local company"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-US-FOREIGN-01-S1",
+        "title": "Assess entity options",
+        "lane": "legal",
+        "durationDays": 5,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-US-FOREIGN-01-S2",
+        "title": "Set up US entity or teaming deal",
+        "lane": "legal",
+        "durationDays": 30,
+        "dependsOn": [
+          "CL-US-FOREIGN-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-US-CYBER-01",
+    "jurisdiction": "US",
+    "framework": "US federal information security requirements (general)",
+    "title": "IT contractors must meet security controls",
+    "plain": "Software and IT work for US agencies comes with security controls. You may be asked to show how you meet them.",
+    "technical": "IT contractors commonly must implement specified security control baselines, report incidents and may be assessed before authorisation to handle government data.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "US"
+        },
+        {
+          "fact": "sector",
+          "operator": "in",
+          "value": [
+            "it_software",
+            "telecom",
+            "urban_smart_city",
+            "healthcare",
+            "defence_security",
+            "consulting_services"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "List which security controls you already meet",
+      "Plan for gaps before the contract starts",
+      "Prepare an incident-reporting process"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-US-CYBER-01-S1",
+        "title": "Self-assess controls",
+        "lane": "tech",
+        "durationDays": 5,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-US-CYBER-01-S2",
+        "title": "Draft security plan",
+        "lane": "docs",
+        "durationDays": 4,
+        "dependsOn": [
+          "CL-US-CYBER-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-WB-ELIG-01",
+    "jurisdiction": "WB",
+    "framework": "World Bank Procurement Regulations (general)",
+    "title": "Who may bid on bank-funded projects",
+    "plain": "Firms from member countries may usually bid on World Bank funded work. Firms banned by the bank, and some state-owned firms, may not.",
+    "technical": "Eligibility is open to firms from eligible countries, subject to exclusions for debarred firms and certain publicly owned enterprises that do not meet independence conditions.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "fundingSource",
+          "operator": "equal",
+          "value": "world_bank"
+        }
+      ]
+    },
+    "actionItems": [
+      "Check the list of debarred firms",
+      "State your country of registration clearly",
+      "Prove independence if your firm is state-owned"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-WB-ELIG-01-S1",
+        "title": "Check eligibility statements",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-WB-ELIG-01-S2",
+        "title": "Complete eligibility forms",
+        "lane": "docs",
+        "durationDays": 2,
+        "dependsOn": [
+          "CL-WB-ELIG-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-WB-COI-01",
+    "jurisdiction": "WB",
+    "framework": "World Bank Procurement Regulations (general)",
+    "title": "Conflict of interest disqualifies a bidder",
+    "plain": "You cannot bid if you helped design the project or share ownership with another bidder. Declare any link.",
+    "technical": "A bidder with a conflict of interest, such as involvement in preparing documents or common ownership with another bidder, may be disqualified.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "fundingSource",
+          "operator": "equal",
+          "value": "world_bank"
+        }
+      ]
+    },
+    "actionItems": [
+      "List past work for the buyer on this project",
+      "Check ownership links with other likely bidders",
+      "Sign the conflict-of-interest declaration"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-WB-COI-01-S1",
+        "title": "Review conflicts internally",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-WB-STAND-01",
+    "jurisdiction": "WB",
+    "framework": "World Bank Procurement Regulations (general)",
+    "title": "Notice of intent to award, then a standstill",
+    "plain": "Before signing, the buyer tells all bidders who is going to win and why. A short waiting period lets losers ask questions or complain.",
+    "technical": "For larger contracts, a notification of intention to award is issued with scoring and reasons, followed by a standstill period before contract signature during which bidders may request a debrief or file a complaint.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "fundingSource",
+          "operator": "equal",
+          "value": "world_bank"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 1000000
+        }
+      ]
+    },
+    "actionItems": [
+      "Read the notice carefully on the day it arrives",
+      "Request a debrief within the stated days",
+      "Prepare your complaint grounds in time"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-WB-STAND-01-S1",
+        "title": "Note award notice date",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-WB-STAND-01-S2",
+        "title": "Request debrief",
+        "lane": "legal",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-WB-STAND-01-S1"
+        ]
+      }
+    ],
+    "version": "v2",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "supersedes": "CL-WB-STAND-01-V1",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-WB-STAND-01-V1",
+    "jurisdiction": "WB",
+    "framework": "World Bank Procurement Regulations (general)",
+    "title": "Notice of intent to award, then a standstill",
+    "plain": "Winners were announced to bidders and complaints could be raised, but the notice gave fewer reasons and no fixed waiting period.",
+    "technical": "Earlier practice lacked a mandatory standstill and gave bidders less information on scoring.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "fundingSource",
+          "operator": "equal",
+          "value": "world_bank"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 1000000
+        }
+      ]
+    },
+    "actionItems": [
+      "Read the notice carefully on the day it arrives",
+      "Request a debrief within the stated days",
+      "Prepare your complaint grounds in time"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-WB-STAND-01-V1-S1",
+        "title": "Note award notice date",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-WB-STAND-01-V1-S2",
+        "title": "Request debrief",
+        "lane": "legal",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-WB-STAND-01-V1-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 1300,
+    "lastReviewedDaysAgo": 500,
+    "status": "superseded",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-WB-BSD-01",
+    "jurisdiction": "WB",
+    "framework": "World Bank Procurement Regulations (general)",
+    "title": "Bid-securing declaration instead of a guarantee",
+    "plain": "Instead of a bank guarantee, some bank-funded tenders accept a signed promise not to withdraw your bid. Breaking it can get you suspended.",
+    "technical": "A bid-securing declaration may replace a bid security; a bidder who withdraws within validity or fails to sign after award may be suspended from future bidding for a stated period.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "fundingSource",
+          "operator": "equal",
+          "value": "world_bank"
+        },
+        {
+          "fact": "category",
+          "operator": "in",
+          "value": [
+            "works",
+            "goods",
+            "services"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "Check whether a declaration is allowed",
+      "Sign it at director level",
+      "Do not withdraw during the validity period"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-WB-BSD-01-S1",
+        "title": "Prepare bid-securing declaration",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": []
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-WB-DEBAR-01",
+    "jurisdiction": "WB",
+    "framework": "World Bank Procurement Regulations (general)",
+    "title": "Debarment and sanctions",
+    "plain": "Development banks keep lists of firms banned for fraud or corruption. Being on a list means you cannot bid.",
+    "technical": "Firms found to have engaged in sanctionable practices may be debarred, publicly listed and, in some cases, cross-debarred by other multilateral banks.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "fundingSource",
+          "operator": "in",
+          "value": [
+            "world_bank",
+            "adb",
+            "afdb"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "Check lists for your firm and subcontractors",
+      "Train staff on prohibited practices",
+      "Keep clean records of agent payments"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-WB-DEBAR-01-S1",
+        "title": "Screen company and partners",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-MDB-ANTICORR-01",
+    "jurisdiction": "WB",
+    "framework": "Multilateral development bank anti-corruption guidelines (general)",
+    "title": "Fraud and corruption: audit rights and declarations",
+    "plain": "By bidding on bank-funded work you agree to follow anti-corruption rules and allow the bank to audit your records.",
+    "technical": "Bidders and contractors agree to observe the highest ethical standard, disclose commissions paid to agents and permit inspection of accounts and records by the financing institution.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "fundingSource",
+          "operator": "in",
+          "value": [
+            "world_bank",
+            "adb",
+            "afdb"
+          ]
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 500000
+        }
+      ]
+    },
+    "actionItems": [
+      "Disclose agents and commissions",
+      "Keep accounts open for audit",
+      "Sign the anti-corruption undertaking"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-MDB-ANTICORR-01-S1",
+        "title": "Prepare undertaking and agent list",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-MDB-ANTICORR-01-S2",
+        "title": "Sign and attach",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-MDB-ANTICORR-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-ADB-CONS-01",
+    "jurisdiction": "WB",
+    "framework": "Multilateral bank consultant selection guidelines (general)",
+    "title": "Consulting and service firms are ranked on quality and cost",
+    "plain": "Bank-funded consulting and service jobs are usually scored on quality first, then cost. Your team CVs and approach carry heavy weight.",
+    "technical": "Consultant selection commonly uses quality- and cost-based selection with a technical pass mark; key expert qualifications and methodology are scored before price.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "fundingSource",
+          "operator": "in",
+          "value": [
+            "adb",
+            "afdb",
+            "world_bank"
+          ]
+        }
+      ],
+      "any": [
+        {
+          "fact": "category",
+          "operator": "in",
+          "value": [
+            "consultancy",
+            "services"
+          ]
+        },
+        {
+          "fact": "method",
+          "operator": "in",
+          "value": [
+            "qcbs",
+            "rfp"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "Prepare CVs in the requested format",
+      "Show how you would do the work step by step",
+      "Check conflict-of-interest rules for the team"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-ADB-CONS-01-S1",
+        "title": "Assemble expert CVs",
+        "lane": "docs",
+        "durationDays": 4,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-ADB-CONS-01-S2",
+        "title": "Write approach and method",
+        "lane": "docs",
+        "durationDays": 5,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-ADB-CONS-01-S3",
+        "title": "Price proposal",
+        "lane": "finance",
+        "durationDays": 2,
+        "dependsOn": [
+          "CL-ADB-CONS-01-S1",
+          "CL-ADB-CONS-01-S2"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-AE-ICV-01",
+    "jurisdiction": "AE",
+    "framework": "UAE In-Country Value programme (general)",
+    "title": "In-Country Value (ICV) is scored in awards",
+    "plain": "UAE buyers score how much of your spending stays in the country. A higher ICV score can lift your bid.",
+    "technical": "Bids may carry a weighted score for in-country value, based on certified local spend, local workforce and local supply chain; certificates are issued after audit.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "AE"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 500000
+        }
+      ]
+    },
+    "actionItems": [
+      "Get an ICV certificate before bidding",
+      "Plan local hiring and local purchasing",
+      "Ask the buyer what weight ICV carries"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-AE-ICV-01-S1",
+        "title": "Apply for ICV certificate",
+        "lane": "docs",
+        "durationDays": 30,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-AE-ICV-01-S2",
+        "title": "Plan local supply chain",
+        "lane": "tech",
+        "durationDays": 5,
+        "dependsOn": []
+      }
+    ],
+    "version": "v2",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "supersedes": "CL-AE-ICV-01-V1",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-AE-ICV-01-V1",
+    "jurisdiction": "AE",
+    "framework": "UAE In-Country Value programme (general)",
+    "title": "In-Country Value (ICV) is scored in awards",
+    "plain": "UAE buyers gave some credit for local spending, with a simpler and lower weighting.",
+    "technical": "Earlier schemes used lighter scoring and fewer audited elements for local value.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "AE"
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 500000
+        }
+      ]
+    },
+    "actionItems": [
+      "Get an ICV certificate before bidding",
+      "Plan local hiring and local purchasing",
+      "Ask the buyer what weight ICV carries"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-AE-ICV-01-V1-S1",
+        "title": "Apply for ICV certificate",
+        "lane": "docs",
+        "durationDays": 30,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-AE-ICV-01-V1-S2",
+        "title": "Plan local supply chain",
+        "lane": "tech",
+        "durationDays": 5,
+        "dependsOn": []
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 1100,
+    "lastReviewedDaysAgo": 500,
+    "status": "superseded",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-SA-LC-01",
+    "jurisdiction": "SA",
+    "framework": "Saudi local content requirements (general)",
+    "title": "Local content counts in Saudi tenders",
+    "plain": "Saudi buyers favour suppliers who spend locally and employ local people. You may need to submit a local content plan.",
+    "technical": "Tenders may require a local content commitment, mandatory minimum percentages in some categories and a price preference for local suppliers.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "SA"
+        }
+      ]
+    },
+    "actionItems": [
+      "Calculate your local content share",
+      "Prepare a local content plan",
+      "Identify Saudi suppliers and partners"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-SA-LC-01-S1",
+        "title": "Calculate local content",
+        "lane": "finance",
+        "durationDays": 4,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-SA-LC-01-S2",
+        "title": "Write local content plan",
+        "lane": "docs",
+        "durationDays": 4,
+        "dependsOn": [
+          "CL-SA-LC-01-S1"
+        ]
+      }
+    ],
+    "version": "v2",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "supersedes": "CL-SA-LC-01-V1",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-SA-LC-01-V1",
+    "jurisdiction": "SA",
+    "framework": "Saudi local content requirements (general)",
+    "title": "Local content counts in Saudi tenders",
+    "plain": "Saudi buyers gave some preference to local suppliers and asked for a basic local content declaration.",
+    "technical": "Earlier rules used fewer categories with mandatory local content and a smaller price preference.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "equal",
+          "value": "SA"
+        }
+      ]
+    },
+    "actionItems": [
+      "Calculate your local content share",
+      "Prepare a local content plan",
+      "Identify Saudi suppliers and partners"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-SA-LC-01-V1-S1",
+        "title": "Calculate local content",
+        "lane": "finance",
+        "durationDays": 4,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-SA-LC-01-V1-S2",
+        "title": "Write local content plan",
+        "lane": "docs",
+        "durationDays": 4,
+        "dependsOn": [
+          "CL-SA-LC-01-V1-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 1000,
+    "lastReviewedDaysAgo": 500,
+    "status": "superseded",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GULF-LC-01",
+    "jurisdiction": "GULF",
+    "framework": "Gulf local content and local partner practice (general)",
+    "title": "Local content and local partners count in Gulf tenders",
+    "plain": "Gulf buyers prefer firms registered locally or working with a local partner, and often score local content. Check if foreign firms may bid alone.",
+    "technical": "Public tenders may be limited to locally registered firms or require local partners, with preference margins and scoring for local content and local hiring.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "AE",
+            "SA",
+            "QA"
+          ]
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 300000
+        }
+      ]
+    },
+    "actionItems": [
+      "Check if you may bid alone",
+      "Find a local partner if needed",
+      "Prepare commercial registration papers"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GULF-LC-01-S1",
+        "title": "Review local-entity rules",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-GULF-LC-01-S2",
+        "title": "Agree local partner",
+        "lane": "legal",
+        "durationDays": 15,
+        "dependsOn": [
+          "CL-GULF-LC-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GULF-AGENT-01",
+    "jurisdiction": "GULF",
+    "framework": "Gulf commercial agency and local partner rules (general)",
+    "title": "Foreign firms may need a local agent or sponsor",
+    "plain": "In several Gulf countries, a foreign firm may need a locally registered agent or partner to bid or to be paid.",
+    "technical": "Foreign suppliers may be required to act through a registered commercial agent, branch or joint venture with a local entity to qualify or contract.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "AE",
+            "SA",
+            "QA"
+          ]
+        },
+        {
+          "fact": "requiresLocalEntity",
+          "operator": "equal",
+          "value": true
+        }
+      ]
+    },
+    "actionItems": [
+      "Confirm whether an agent or branch is needed",
+      "Check agent registration rules",
+      "Agree fees and roles in writing"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GULF-AGENT-01-S1",
+        "title": "Choose local entity route",
+        "lane": "legal",
+        "durationDays": 7,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-GULF-AGENT-01-S2",
+        "title": "Sign agency or JV agreement",
+        "lane": "legal",
+        "durationDays": 14,
+        "dependsOn": [
+          "CL-GULF-AGENT-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GULF-BOND-01",
+    "jurisdiction": "GULF",
+    "framework": "Gulf tender bank guarantee practice (general)",
+    "title": "Bank guarantees must follow the buyer's format",
+    "plain": "Gulf buyers often insist on bank guarantees in an exact format from approved local banks. A wrong format can reject your bid.",
+    "technical": "Bid and performance guarantees are generally accepted only from approved banks in the stated wording and currency, with defined validity and claim periods.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "country",
+          "operator": "in",
+          "value": [
+            "AE",
+            "SA",
+            "QA"
+          ]
+        },
+        {
+          "fact": "emdUSD",
+          "operator": "greaterThan",
+          "value": 0
+        }
+      ]
+    },
+    "actionItems": [
+      "Get the buyer's guarantee format",
+      "Check the list of approved banks",
+      "Plan time for issuing and confirming the guarantee"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GULF-BOND-01-S1",
+        "title": "Confirm format and banks",
+        "lane": "finance",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-GULF-BOND-01-S2",
+        "title": "Issue guarantee",
+        "lane": "finance",
+        "durationDays": 6,
+        "dependsOn": [
+          "CL-GULF-BOND-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GL-ANTICORR-01",
+    "jurisdiction": "GLOBAL",
+    "framework": "Common tender practice (general)",
+    "title": "Integrity and anti-corruption declaration",
+    "plain": "Larger tenders ask you to sign a statement that you have not paid bribes and will not. Breaking it can end your contract and ban you.",
+    "technical": "Bidders commonly sign an integrity pledge covering bribery, collusion and fraud, with remedies including termination and exclusion from future tenders.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 3000000
+        }
+      ]
+    },
+    "actionItems": [
+      "Have a director sign the declaration",
+      "Check agent and consultant arrangements",
+      "Keep a written anti-bribery policy ready"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GL-ANTICORR-01-S1",
+        "title": "Review integrity policy",
+        "lane": "legal",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-GL-ANTICORR-01-S2",
+        "title": "Sign declaration",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-GL-ANTICORR-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GL-VALID-01",
+    "jurisdiction": "GLOBAL",
+    "framework": "Common tender practice (general)",
+    "title": "Your price must stay valid for a set period",
+    "plain": "Your bid stays valid for a number of days after the deadline. You cannot change or take back your price in that time.",
+    "technical": "Bids must remain valid for the stated validity period, and extensions may be requested before expiry; withdrawal within validity can lead to forfeiture of security.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 1500000
+        },
+        {
+          "fact": "method",
+          "operator": "in",
+          "value": [
+            "open_tender",
+            "two_stage",
+            "qcbs"
+          ]
+        }
+      ]
+    },
+    "actionItems": [
+      "Note the validity period",
+      "Confirm supplier quotes stay valid as long",
+      "Ask your bank to match guarantee validity"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GL-VALID-01-S1",
+        "title": "Check validity and align quotes",
+        "lane": "finance",
+        "durationDays": 2,
+        "dependsOn": []
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GL-PREBID-01",
+    "jurisdiction": "GLOBAL",
+    "framework": "Common tender practice (general)",
+    "title": "Pre-bid meeting and question window",
+    "plain": "Buyers often hold a pre-bid meeting and accept questions until a cut-off date. Questions and answers can change the requirements.",
+    "technical": "A pre-bid conference or clarification period allows bidders to seek clarification; written responses may be issued as addenda binding on all bidders.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 500000
+        },
+        {
+          "fact": "daysToDeadline",
+          "operator": "greaterThanInclusive",
+          "value": 7
+        },
+        {
+          "fact": "daysToDeadline",
+          "operator": "lessThanInclusive",
+          "value": 25
+        }
+      ]
+    },
+    "actionItems": [
+      "Attend or join the pre-bid meeting",
+      "Send questions before the cut-off",
+      "Read every addendum"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GL-PREBID-01-S1",
+        "title": "Prepare and send questions",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-GL-PREBID-01-S2",
+        "title": "Review addenda",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-GL-PREBID-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GL-CLAR-01",
+    "jurisdiction": "GLOBAL",
+    "framework": "Common tender practice (general)",
+    "title": "Last days: questions have usually closed",
+    "plain": "In the final days before the deadline the buyer normally stops answering questions. Plan to finalise your bid with what you know.",
+    "technical": "Clarification windows commonly close before the submission deadline, after which bidders must rely on issued documents and addenda.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "daysToDeadline",
+          "operator": "greaterThanInclusive",
+          "value": 0
+        },
+        {
+          "fact": "daysToDeadline",
+          "operator": "lessThanInclusive",
+          "value": 6
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 100000
+        }
+      ]
+    },
+    "actionItems": [
+      "Freeze your approach and price",
+      "Do a final completeness check",
+      "Submit early, not at the last minute"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GL-CLAR-01-S1",
+        "title": "Final compliance check",
+        "lane": "docs",
+        "durationDays": 1,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-GL-CLAR-01-S2",
+        "title": "Submit bid",
+        "lane": "submit",
+        "durationDays": 1,
+        "dependsOn": [
+          "CL-GL-CLAR-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GL-LONG-01",
+    "jurisdiction": "GLOBAL",
+    "framework": "Common tender practice (general)",
+    "title": "Long contracts need price adjustment and exit terms",
+    "plain": "On contracts of two years or more, prices and key terms can drift. Check how price changes, renewals and termination are handled.",
+    "technical": "Multi-year contracts commonly include price adjustment mechanisms, review points, extension options and termination for convenience or default.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "contractMonths",
+          "operator": "greaterThanInclusive",
+          "value": 24
+        }
+      ]
+    },
+    "actionItems": [
+      "Read price adjustment and termination terms",
+      "Model costs over the whole period",
+      "Note renewal and review dates"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GL-LONG-01-S1",
+        "title": "Review long-term terms",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-GL-LONG-01-S2",
+        "title": "Model multi-year costs",
+        "lane": "finance",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-GL-LONG-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GL-CONFID-01",
+    "jurisdiction": "GLOBAL",
+    "framework": "Common tender practice (general)",
+    "title": "Private buyers: confidentiality and non-disclosure",
+    "plain": "Company buyers often ask you to keep tender documents secret and sometimes to sign a non-disclosure agreement before seeing them.",
+    "technical": "Corporate procurement commonly conditions access to documents on a confidentiality agreement and restricts use and sharing of the information received.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "buyerType",
+          "operator": "equal",
+          "value": "corporate"
+        }
+      ]
+    },
+    "actionItems": [
+      "Read the non-disclosure terms",
+      "Limit sharing inside your team",
+      "Ask how long confidentiality lasts"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GL-CONFID-01-S1",
+        "title": "Review and sign NDA",
+        "lane": "legal",
+        "durationDays": 2,
+        "dependsOn": []
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  },
+  {
+    "id": "CL-GL-JV-01",
+    "jurisdiction": "GLOBAL",
+    "framework": "Common tender practice (general)",
+    "title": "Joint ventures: shared responsibility",
+    "plain": "If you bid as a joint venture, each partner is usually fully responsible to the buyer for the whole contract, not only its own share.",
+    "technical": "Joint ventures commonly accept joint and several liability, designate a lead member with authority to bind partners and may require all members to meet certain criteria.",
+    "appliesWhen": {
+      "all": [
+        {
+          "fact": "jvAllowed",
+          "operator": "equal",
+          "value": true
+        },
+        {
+          "fact": "valueUSD",
+          "operator": "greaterThanInclusive",
+          "value": 1000000
+        }
+      ]
+    },
+    "actionItems": [
+      "Name a lead partner with authority to sign",
+      "Divide scope in a written agreement",
+      "Check which criteria each partner must meet alone"
+    ],
+    "roadmapSteps": [
+      {
+        "id": "CL-GL-JV-01-S1",
+        "title": "Agree partner roles",
+        "lane": "legal",
+        "durationDays": 5,
+        "dependsOn": []
+      },
+      {
+        "id": "CL-GL-JV-01-S2",
+        "title": "Sign JV agreement",
+        "lane": "docs",
+        "durationDays": 3,
+        "dependsOn": [
+          "CL-GL-JV-01-S1"
+        ]
+      }
+    ],
+    "version": "v1",
+    "effectiveFromDaysAgo": 400,
+    "lastReviewedDaysAgo": 60,
+    "status": "active",
+    "disclaimer": "Illustrative summary of a general rule. Not legal advice. Check the tender document."
+  }
+]

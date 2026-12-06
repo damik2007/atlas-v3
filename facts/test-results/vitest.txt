@@ -1,0 +1,33 @@
+
+ RUN  v2.1.9 /Users/damikreddy/Desktop/Atlas 3.0/atlas
+
+ ✓ |app| src/data/__tests__/data.test.js (19 tests) 381ms
+ ✓ |engine| src/engine/__tests__/laws.roadmap.test.js (22 tests) 22ms
+ ✓ |engine| src/engine/__tests__/tools.test.js (25 tests) 24ms
+ ✓ |engine| src/engine/__tests__/eligibility.test.js (22 tests) 43ms
+ ✓ |engine| src/engine/__tests__/win.policy.test.js (23 tests) 45ms
+ ✓ |app| src/__tests__/integration.test.js (8 tests) 256ms
+ ✓ |app| src/pages/history/stats.test.js (9 tests) 14ms
+ ✓ |server| server/__tests__/engines.test.js (9 tests) 311ms
+ ✓ |server| server/__tests__/crud.test.js (7 tests) 425ms
+ ✓ |app| src/pages/saved/ics.test.js (8 tests) 2ms
+ ✓ |app| src/pages/plan/layout.test.js (13 tests) 11ms
+ ✓ |server| server/__tests__/auth.test.js (11 tests) 649ms
+ ✓ |app| src/pages/eligibility/groups.test.js (7 tests) 2ms
+ ✓ |app| src/app/worker/workerParity.test.js (12 tests) 37ms
+ ✓ |app| src/pages/explore/colorScale.test.js (7 tests) 5ms
+ ✓ |app| src/pages/company/companyForm.test.js (3 tests) 10ms
+ ✓ |app| src/pages/news/validation.test.js (4 tests) 3ms
+ ✓ |server| server/__tests__/feedback.test.js (7 tests) 55ms
+ ✓ |app| src/pages/compare/rows.test.js (4 tests) 2ms
+ ✓ |app| src/app/nextStep.test.js (4 tests) 1ms
+ ✓ |server| server/__tests__/catalog.test.js (12 tests) 89ms
+ ✓ |server| server/__tests__/isolation.test.js (9 tests) 769ms
+ ✓ |app| src/design/format.test.js (3 tests) 10ms
+ ✓ |server| server/__tests__/health.test.js (5 tests) 12ms
+
+ Test Files  24 passed (24)
+      Tests  253 passed (253)
+   Start at  19:45:57
+   Duration  3.90s (transform 865ms, setup 0ms, collect 19.46s, tests 3.18s, environment 3ms, prepare 1.50s)
+

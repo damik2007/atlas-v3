@@ -1,0 +1,21 @@
+/* Light and dark palettes (exact values from the shared contract C9).
+   .at-theme-light / .at-theme-dark let the dev Gallery show both themes side by side. */
+:root, :root[data-theme="light"], .at-theme-light {
+  --bg: #F6F1E7; --surface: #FFFDF8; --surface-2: #EFE8D8;
+  --ink: #10263B; --ink-2: #3C5266; --ink-3: #6B7C8C;
+  --line: #D9CFBA; --accent: #E8871E; --accent-ink: #1B1203;
+  --good: #0F7C7A; --warn: #B7791F; --bad: #C2412D; --info: #2F6FA8;
+  --map-sea: #E4EAEE; --map-0: #E9E2D0; --map-1: #F3D9A8; --map-2: #F0B45F; --map-3: #E8871E; --map-4: #B4540B; --map-stroke: #9B8F76;
+  /* ≤ 4% ink-black grain */
+  --paper-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");
+}
+:root[data-theme="dark"], .at-theme-dark {
+  --bg: #0B1623; --surface: #12233A; --surface-2: #192D48;
+  --ink: #EDE7DA; --ink-2: #B9C3CC; --ink-3: #8796A5;
+  --line: #27405C; --accent: #F2A03D; --accent-ink: #1B1203;
+  --good: #4FC1BC; --warn: #E3B04B; --bad: #EE7B66; --info: #6FA8DC;
+  --map-sea: #0A1A2B; --map-0: #1A2E47; --map-1: #35486A; --map-2: #7A6A55; --map-3: #C98A35; --map-4: #F2A03D; --map-stroke: #3B5675;
+  /* ≤ 6% light grain */
+  --paper-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.06'/%3E%3C/svg%3E");
+}
+.at-theme-light, .at-theme-dark { background: var(--bg); color: var(--ink); }

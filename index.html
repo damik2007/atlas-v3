@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ATLAS: find the tender, know the rules, plan the win</title>
+    <meta name="description" content="ATLAS helps a company find tenders worldwide, understand the rules, check eligibility and plan a day-by-day route to submit." />
+    <meta name="theme-color" content="#F6F1E7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0B1623" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      /* Pre-paint theme: reads the saved choice (atlas:v1) or the system setting so there is no flash. */
+      (function () {
+        var t = 'system';
+        try {
+          var raw = localStorage.getItem('atlas:v1');
+          if (raw) { var s = JSON.parse(raw); if (s && s.state && s.state.theme) t = s.state.theme; }
+        } catch (e) {}
+        var dark = t === 'dark' || (t !== 'light' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/app/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+flowchart TD
+    T[Tender Specifications] --> M{Match Engine}
+    C[Company Attributes] --> M
+    M --> S1[Sector Alignment: 28%]
+    M --> S2[BM25 Text Search: 22%]
+    M --> S3[Turnover Fit: 15%]
+    M --> S4[Geographic Reach: 12%]
+    M --> S5[Deadline Feasibility: 10%]
+    M --> S6[Eligibility Checks: 13%]
+    S1 & S2 & S3 & S4 & S5 & S6 --> Total[Composite Match Score: 0-100]

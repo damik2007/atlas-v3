@@ -1,0 +1,8 @@
+flowchart TD
+    Req[Incoming HTTP Request] --> Auth[JWT Bearer Verification]
+    Auth --> Valid{Token Valid?}
+    Valid -- No --> Deny[401 Unauthorized]
+    Valid -- Yes --> Role{Check User Role}
+    Role -- Lead --> Full[Full Executive & Financial Access]
+    Role -- Manager --> Scope[Procurement Operations Only]
+    Role -- Analyst --> Read[Read & Evaluation Only]

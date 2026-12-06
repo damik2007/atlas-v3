@@ -1,0 +1,154 @@
+newman
+
+ATLAS Tenders API Test Suite
+
+❏ 01 Auth
+↳ Register User
+  POST http://localhost:3098/api/auth/register [201 Created, 1.15kB, 43ms]
+  ✓  Status code is 201
+  ✓  Token returned and stored
+
+↳ Login User A
+  POST http://localhost:3098/api/auth/login [200 OK, 1.16kB, 27ms]
+  ✓  Status code is 200
+  ✓  Valid token received
+
+↳ Get Current Profile (Me)
+  GET http://localhost:3098/api/auth/me [200 OK, 848B, 2ms]
+  ✓  Status code is 200
+  ✓  Profile matches User A
+
+↳ Reject Wrong Password
+  POST http://localhost:3098/api/auth/login [401 Unauthorized, 811B, 27ms]
+  ✓  Status code is 401
+
+❏ 02 Bootstrap
+↳ Fast Bootstrap
+  GET http://localhost:3098/api/bootstrap [200 OK, 2.34kB, 2ms]
+  ✓  Status code is 200
+  ✓  Bootstrap returns user and active company
+
+❏ 03 Companies CRUD
+↳ List Companies
+  GET http://localhost:3098/api/companies [200 OK, 2.15kB, 1ms]
+  ✓  Status code is 200
+
+↳ Create Company
+  POST http://localhost:3098/api/companies [201 Created, 1.14kB, 1ms]
+  ✓  Status code is 201
+
+↳ Get Company Details
+  GET http://localhost:3098/api/companies/co_1794679099681_12 [200 OK, 1.13kB, 1ms]
+  ✓  Status code is 200
+  ✓  Matches created company
+
+↳ Update Company (PATCH)
+  PATCH http://localhost:3098/api/companies/co_1794679099681_12 [200 OK, 1.09kB, 1ms]
+  ✓  Status code is 200
+
+↳ Delete Company
+  DELETE http://localhost:3098/api/companies/co_1794679099681_12 [204 No Content, 551B, 1ms]
+  ✓  Status code is 204
+
+❏ 04 Notes CRUD
+↳ Create Private Note
+  POST http://localhost:3098/api/notes [201 Created, 960B, 1ms]
+  ✓  Status code is 201
+
+↳ List Notes for Tender
+  GET http://localhost:3098/api/notes?tenderId=TND-IN-0001 [200 OK, 957B, 0µs]
+  ✓  Status code is 200
+
+↳ Delete Note
+  DELETE http://localhost:3098/api/notes/note_1794679099724_13 [204 No Content, 551B, 1ms]
+  ✓  Status code is 204
+
+❏ 05 Saved Tenders
+↳ Save Tender
+  POST http://localhost:3098/api/saved [201 Created, 3.16kB, 2ms]
+  ✓  Status code is 201
+
+↳ List Saved Tenders
+  GET http://localhost:3098/api/saved [200 OK, 3.16kB, 2ms]
+  ✓  Status code is 200
+
+↳ Unsave Tender
+  DELETE http://localhost:3098/api/saved/TND-IN-0001 [204 No Content, 551B, 1ms]
+  ✓  Status code is 204
+
+❏ 06 Catalog & XML
+↳ Get Countries
+  GET http://localhost:3098/api/countries [200 OK, 13.23kB, 1ms]
+  ✓  Status code is 200
+
+↳ Get Tenders Filtered
+  GET http://localhost:3098/api/tenders?country=IN [200 OK, 149.2kB, 2ms]
+  ✓  Status code is 200
+
+↳ Get Tender Detail
+  GET http://localhost:3098/api/tenders/TND-IN-0001 [200 OK, 3.05kB, 1ms]
+  ✓  Status code is 200
+
+↳ Get Tender XML View
+  GET http://localhost:3098/api/tenders/TND-IN-0001.xml [200 OK, 1.4kB, 0µs]
+  ✓  Status code is 200
+  ✓  Content-Type is XML
+
+❏ 07 Engines Parity
+↳ Match Tenders Engine
+  POST http://localhost:3098/api/engines/match [200 OK, 245.05kB, 34ms]
+  ✓  Status code is 200
+
+↳ Check Eligibility Engine
+  POST http://localhost:3098/api/engines/eligibility [200 OK, 2.77kB, 2ms]
+  ✓  Status code is 200
+
+❏ 08 Feedback Survey
+↳ Submit Feedback
+  POST http://localhost:3098/api/feedback [201 Created, 880B, 1ms]
+  ✓  Status code is 201
+
+↳ Honeypot Spam Defense Check
+  POST http://localhost:3098/api/feedback [400 Bad Request, 798B, 1ms]
+  ✓  Status code is 400 for spam
+
+↳ Feedback Summary Aggregates
+  GET http://localhost:3098/api/feedback/summary [200 OK, 880B, 1ms]
+  ✓  Status code is 200
+
+↳ Feedback Export Auth Check
+  GET http://localhost:3098/api/feedback/export [401 Unauthorized, 743B, 1ms]
+  ✓  Status code is 401 without export key
+
+↳ Feedback Export With Key
+  GET http://localhost:3098/api/feedback/export [200 OK, 1.18kB, 1ms]
+  ✓  Status code is 200 with valid export key
+
+❏ 09 Health & Metadata
+↳ Health Check
+  GET http://localhost:3098/api/health [200 OK, 749B, 0µs]
+  ✓  Status code is 200
+
+↳ API Version
+  GET http://localhost:3098/api/version [200 OK, 828B, 0µs]
+  ✓  Status code is 200
+
+┌─────────────────────────┬──────────────────┬─────────────────┐
+│                         │         executed │          failed │
+├─────────────────────────┼──────────────────┼─────────────────┤
+│              iterations │                1 │               0 │
+├─────────────────────────┼──────────────────┼─────────────────┤
+│                requests │               29 │               0 │
+├─────────────────────────┼──────────────────┼─────────────────┤
+│            test-scripts │               29 │               0 │
+├─────────────────────────┼──────────────────┼─────────────────┤
+│      prerequest-scripts │                0 │               0 │
+├─────────────────────────┼──────────────────┼─────────────────┤
+│              assertions │               35 │               0 │
+├─────────────────────────┴──────────────────┴─────────────────┤
+│ total run duration: 453ms                                    │
+├──────────────────────────────────────────────────────────────┤
+│ total data received: 422.44kB (approx)                       │
+├──────────────────────────────────────────────────────────────┤
+│ average response time: 6ms [min: 1ms, max: 43ms, s.d.: 11ms] │
+└──────────────────────────────────────────────────────────────┘

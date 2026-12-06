@@ -1,0 +1,6 @@
+flowchart LR
+    App[ATLAS Frontend] --> Cache[IndexedDB / LocalStorage]
+    Cache --> Engine[Client-Side Engine Execution]
+    App --> Network{Online?}
+    Network -- Yes --> Cloud[Sync Notes & Saved Tenders to Azure]
+    Network -- No --> Local[Serve from Client Precomputed Cache]

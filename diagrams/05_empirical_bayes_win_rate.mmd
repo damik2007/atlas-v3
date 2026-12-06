@@ -1,0 +1,6 @@
+flowchart TD
+    Awards[(Historical Public Awards: 800)] --> Prior[Compute Regional Prior Rate]
+    Vendor[Vendor Bidding Track Record] --> Bayes[Empirical Bayes Pooling]
+    Prior --> Bayes
+    Bayes --> Post[Posterior Win Probability]
+    Post --> Wilson[Wilson Score 95% Confidence Interval]

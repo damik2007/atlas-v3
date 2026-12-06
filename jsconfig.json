@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "jsx": "react-jsx",
+    "checkJs": false,
+    "paths": {
+      "@data": ["src/data/index.js"],
+      "@data/*": ["src/data/*"],
+      "@engine": ["src/engine/index.js"],
+      "@engine/*": ["src/engine/*"],
+      "@design": ["src/design/index.js"],
+      "@design/*": ["src/design/*"],
+      "@app": ["src/app/index.js"],
+      "@app/*": ["src/app/*"],
+      "@pages/*": ["src/pages/*"]
+    }
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "endpoint": "Health Check",
+    "url": "https://atlas-tenders-api-k79b.azurewebsites.net/api/health",
+    "avgLatencyMs": 75,
+    "samples": [
+      109,
+      86,
+      30
+    ]
+  },
+  {
+    "endpoint": "API Version",
+    "url": "https://atlas-tenders-api-k79b.azurewebsites.net/api/version",
+    "avgLatencyMs": 28,
+    "samples": [
+      28,
+      29,
+      28
+    ]
+  },
+  {
+    "endpoint": "Countries Catalog",
+    "url": "https://atlas-tenders-api-k79b.azurewebsites.net/api/countries",
+    "avgLatencyMs": 32,
+    "samples": [
+      34,
+      31,
+      32
+    ]
+  },
+  {
+    "endpoint": "Feedback Summary",
+    "url": "https://atlas-tenders-api-k79b.azurewebsites.net/api/feedback/summary",
+    "avgLatencyMs": 35,
+    "samples": [
+      34,
+      34,
+      38
+    ]
+  },
+  {
+    "endpoint": "Tenders Filter (IN)",
+    "url": "https://atlas-tenders-api-k79b.azurewebsites.net/api/tenders?country=IN",
+    "avgLatencyMs": 50,
+    "samples": [
+      64,
+      46,
+      39
+    ]
+  }
+]

@@ -1,0 +1,70 @@
+// Stub fixtures: 12 clauses and 5 policy events (C4 schemas). Illustrative only.
+
+const D = 'Illustrative summary of a general rule. Not legal advice. Check the tender document.';
+const c = (o) => ({ version: 'v2', effectiveFromDaysAgo: 400, lastReviewedDaysAgo: 30, status: 'active', disclaimer: D, roadmapSteps: [], actionItems: [], ...o });
+const step = (id, title, lane, durationDays, dependsOn = ['read_docs']) => ({ id, title, lane, durationDays, dependsOn });
+
+export const clauses = [
+  c({ id: 'CL-IN-MSME-01', jurisdiction: 'IN', framework: 'General Financial Rules (India)', title: 'Small business preference',
+    plain: 'Small registered businesses may get price preference or fee relief. Bring your registration proof.', technical: 'Micro and small enterprises registered under the national scheme may receive purchase preference and exemption from bid security.',
+    appliesWhen: { all: [{ fact: 'country', operator: 'equal', value: 'IN' }, { fact: 'msmePreference', operator: 'equal', value: true }] },
+    actionItems: ['Attach your small business registration', 'Ask if bid security is waived'], roadmapSteps: [step('msme_proof', 'Collect small business registration proof', 'docs', 2)] }),
+  c({ id: 'CL-IN-EMD-01', jurisdiction: 'IN', framework: 'General Financial Rules (India)', title: 'Bid security (EMD) amount', lastReviewedDaysAgo: 90,
+    plain: 'You pay a small deposit with your bid. It is returned if you lose.', technical: 'Earnest money deposit is normally 2 to 5 percent of estimated value, returnable to unsuccessful bidders.',
+    appliesWhen: { all: [{ fact: 'country', operator: 'equal', value: 'IN' }, { fact: 'emdUSD', operator: 'greaterThan', value: 0 }] },
+    actionItems: ['Arrange a bank guarantee or deposit'], roadmapSteps: [step('emd_instrument', 'Get the bid security instrument from the bank', 'finance', 3)] }),
+  c({ id: 'CL-IN-EMD-OLD', jurisdiction: 'IN', framework: 'General Financial Rules (India)', title: 'Bid security (older rule)', version: 'v1', status: 'superseded', lastReviewedDaysAgo: 300,
+    plain: 'An older rule on bid security amounts that has been replaced.', technical: 'Previous version of the bid security provision, replaced by a later revision.',
+    appliesWhen: { all: [{ fact: 'country', operator: 'equal', value: 'IN' }] }, actionItems: ['Check the current rule instead'] }),
+  c({ id: 'CL-IN-LC-01', jurisdiction: 'IN', framework: 'Public Procurement Order (India)', title: 'Local content preference',
+    plain: 'Goods made in India may get preference. Say how much of your product is local.', technical: 'Class I local suppliers get purchase preference where local content meets the notified threshold.',
+    appliesWhen: { all: [{ fact: 'country', operator: 'equal', value: 'IN' }, { fact: 'category', operator: 'equal', value: 'goods' }] },
+    actionItems: ['Prepare a local content declaration'], roadmapSteps: [step('local_content_decl', 'Prepare local content declaration', 'docs', 2)] }),
+  c({ id: 'CL-IN-QCBS-01', jurisdiction: 'IN', framework: 'General Financial Rules (India)', title: 'Quality and cost based selection',
+    plain: 'Your score mixes quality and price. A strong technical bid matters as much as a low price.', technical: 'Quality and cost based selection ranks bidders on a weighted combination of technical and financial scores.',
+    appliesWhen: { all: [{ fact: 'country', operator: 'equal', value: 'IN' }, { fact: 'method', operator: 'in', value: ['qcbs', 'rfp'] }] },
+    actionItems: ['Plan a technical presentation'], roadmapSteps: [step('tech_presentation', 'Prepare the technical presentation', 'tech', 3, ['tech_bid'])] }),
+  c({ id: 'CL-IN-GFR-01', jurisdiction: 'IN', framework: 'General Financial Rules (India)', title: 'Performance security for works',
+    plain: 'If you win a works contract you give a guarantee that you will finish the job.', technical: 'Successful bidders for works provide performance security, commonly 3 to 5 percent of contract value.',
+    appliesWhen: { all: [{ fact: 'country', operator: 'equal', value: 'IN' }, { fact: 'category', operator: 'equal', value: 'works' }] },
+    actionItems: ['Plan for the performance guarantee'] }),
+  c({ id: 'CL-IN-PBM-01', jurisdiction: 'IN', framework: 'General Financial Rules (India)', title: 'Pre-bid meeting',
+    plain: 'Big tenders have a meeting where you can ask questions. Go, and ask in writing.', technical: 'Pre-bid conferences are held for higher value procurements so bidders can seek clarifications.',
+    appliesWhen: { all: [{ fact: 'country', operator: 'equal', value: 'IN' }, { fact: 'valueUSD', operator: 'greaterThanInclusive', value: 1000000 }] },
+    actionItems: ['Send questions before the meeting'], roadmapSteps: [step('prebid_meeting', 'Attend the pre-bid meeting', 'legal', 1)] }),
+  c({ id: 'CL-SG-GEBIZ-01', jurisdiction: 'SG', framework: 'Government Procurement Rules (Singapore)', title: 'Register on the buyer portal',
+    plain: 'You must have an account on the national portal before you can submit.', technical: 'Suppliers must hold a registered account on the government e-procurement portal to submit responses.',
+    appliesWhen: { all: [{ fact: 'country', operator: 'equal', value: 'SG' }] },
+    actionItems: ['Create or renew your portal account'], roadmapSteps: [step('portal_account', 'Set up the buyer portal account', 'legal', 3)] }),
+  c({ id: 'CL-EU-DIR-01', jurisdiction: 'EU', framework: 'EU Directive 2014/24/EU', title: 'Self-declaration form (ESPD)',
+    plain: 'You fill one standard form to say you meet the basic conditions, instead of sending every paper first.', technical: 'The European Single Procurement Document is a self-declaration of exclusion grounds and selection criteria.',
+    appliesWhen: { any: [{ fact: 'fundingSource', operator: 'equal', value: 'eu_funds' }, { fact: 'country', operator: 'in', value: ['DE', 'FR', 'ES', 'IT', 'NL'] }] },
+    actionItems: ['Complete the standard declaration form'], roadmapSteps: [step('espd_form', 'Complete the self-declaration form', 'docs', 3)] }),
+  c({ id: 'CL-WB-PROC-01', jurisdiction: 'WB', framework: 'World Bank Procurement Regulations', title: 'Integrity declaration',
+    plain: 'You promise not to bribe or cheat, and you accept that the lender can check your books.', technical: 'Bidders sign an anti-corruption declaration and accept audit rights for lender-financed contracts.',
+    appliesWhen: { all: [{ fact: 'fundingSource', operator: 'equal', value: 'world_bank' }] },
+    actionItems: ['Sign the integrity declaration'], roadmapSteps: [step('integrity_decl', 'Sign the lender integrity declaration', 'legal', 2)] }),
+  c({ id: 'CL-GLOBAL-INT-01', jurisdiction: 'GLOBAL', framework: 'General good practice', title: 'Integrity pact for large bids',
+    plain: 'For large contracts, buyers often ask you to sign a fair-dealing promise.', technical: 'Higher-value tenders commonly require a signed integrity pact between bidder and buyer.',
+    appliesWhen: { all: [{ fact: 'valueUSD', operator: 'greaterThanInclusive', value: 500000 }] },
+    actionItems: ['Sign the integrity pact'], roadmapSteps: [step('integrity_pact', 'Sign the integrity pact', 'legal', 1)] }),
+  c({ id: 'CL-GLOBAL-TIME-01', jurisdiction: 'GLOBAL', framework: 'General good practice', title: 'Short notice period',
+    plain: 'The deadline is close. Late bids are almost never accepted, so plan to submit early.', technical: 'Where the response period is short, late submissions are normally rejected without exception.',
+    appliesWhen: { all: [{ fact: 'daysToDeadline', operator: 'lessThan', value: 10 }] },
+    actionItems: ['Submit at least one day early'], roadmapSteps: [step('rush_review', 'Do a final check for a short deadline', 'submit', 1, ['approval'])] }),
+];
+
+const ev = (o) => ({ summary: 'Sample policy change for demonstration.', confidence: 'verified', source: { name: 'Official gazette (sample)', url: 'https://example.org' }, affectedSectors: [], affectedClauseIds: [], ...o });
+
+export const policyEvents = [
+  ev({ id: 'POL-IN-0001', country: 'IN', title: 'Lower turnover bar for IT contracts', kind: 'relaxation', status: 'active', publishedDaysAgo: 60, effectiveInDays: -30, affectedSectors: ['it_software'], affectedClauseIds: ['CL-IN-MSME-01'],
+    effects: [{ scope: { country: 'IN', sector: 'it_software' }, path: 'eligibility.minAvgTurnoverUSD', op: 'multiply', value: 0.8 }] }),
+  ev({ id: 'POL-IN-0002', country: 'IN', title: 'Bid security halved for works', kind: 'threshold_change', status: 'active', publishedDaysAgo: 40, effectiveInDays: -10, affectedSectors: ['civil_works'], affectedClauseIds: ['CL-IN-EMD-01', 'CL-IN-EMD-OLD'],
+    effects: [{ scope: { country: 'IN', category: 'works' }, path: 'emdUSD', op: 'multiply', value: 0.5 }] }),
+  ev({ id: 'POL-IN-0003', country: 'IN', title: 'Proposed: software quality rating needed', kind: 'new_requirement', status: 'proposed', confidence: 'reported', publishedDaysAgo: 5, effectiveInDays: 45, affectedSectors: ['it_software'],
+    effects: [{ scope: { country: 'IN', sector: 'it_software' }, path: 'eligibility.requiredCertifications', op: 'add', value: ['cmmi3'] }] }),
+  ev({ id: 'POL-SG-0004', country: 'SG', title: 'Higher net worth for IT bidders', kind: 'threshold_change', status: 'active', publishedDaysAgo: 20, effectiveInDays: -5, affectedSectors: ['it_software'], affectedClauseIds: ['CL-SG-GEBIZ-01'],
+    effects: [{ scope: { country: 'SG', sector: 'it_software' }, path: 'eligibility.minNetWorthUSD', op: 'multiply', value: 1.5 }] }),
+  ev({ id: 'POL-KE-0005', country: 'KE', title: 'Small firm preference for water works', kind: 'preference_change', status: 'active', confidence: 'reported', publishedDaysAgo: 15, effectiveInDays: -2, affectedSectors: ['water_sanitation'],
+    effects: [{ scope: { country: 'KE', sector: 'water_sanitation' }, path: 'eligibility.msmePreference', op: 'set', value: true }] }),
+];

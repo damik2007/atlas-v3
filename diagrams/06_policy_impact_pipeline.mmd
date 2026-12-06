@@ -1,0 +1,6 @@
+flowchart TD
+    Gazette[Official Gazette Amendment] --> Event[Policy Event Ingestion]
+    Event --> Matrix[analyzePolicyImpact Pipeline]
+    Matrix --> Delta[Calculate Portfolio Parameter Delta]
+    Delta --> UI1[Dashboard What Changed Alert]
+    Delta --> UI2[Tender Before/After Diff Table]

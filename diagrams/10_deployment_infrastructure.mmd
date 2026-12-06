@@ -1,0 +1,5 @@
+flowchart TD
+    User([Global Users]) --> CF[Cloudflare Pages Anycast Network]
+    CF --> SPA[Single Page Application Bundle]
+    SPA --> Azure[Azure App Service Linux Basic B1]
+    Azure --> Mongo[(MongoDB Atlas India Central)]
